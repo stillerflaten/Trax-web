@@ -208,7 +208,9 @@ def nytt(l):
     for v in t["versjoner"]:
         smaa = f'<p class="smaa">{v["smaa"]}</p>' if v.get("smaa") else ""
         tlf = "".join(telefon(up, c, n, a) for n, a in v["bilder"])
-        deler.append(f"""<section id="{v["id"]}"><div class="wrap"><div class="versjon">
+        par = f'<div class="par">{tlf}</div>' if tlf else ""
+        klasse = "versjon" if tlf else "versjon uten-bilder"
+        deler.append(f"""<section id="{v["id"]}"><div class="wrap"><div class="{klasse}">
   <div>
     <h2>{v["tittel"]}</h2>
     <p class="dato">{v["dato"]}</p>
@@ -216,7 +218,7 @@ def nytt(l):
     {liste(v["punkter"])}
     {smaa}
   </div>
-  <div class="par">{tlf}</div>
+  {par}
 </div></div></section>""")
     kropp = '<main id="innhold" class="side">\n' + "\n".join(deler) + "\n</main>"
     skriv(s["nytt"], side(l, "nytt", t["tittel"], t["beskrivelse"], kropp))

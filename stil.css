@@ -232,6 +232,7 @@ h2{font-size:clamp(34px,4.4vw,56px);line-height:1.04;font-weight:700}
 .versjon{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:start;border-top:1px solid var(--line);padding-top:48px}
 .versjon .dato{color:var(--muted);font-size:15px;margin:8px 0 0}
 .versjon .liste{grid-template-columns:1fr;margin-top:28px}
+.versjon.uten-bilder{grid-template-columns:minmax(0,1fr)}.versjon.uten-bilder>div{max-width:760px}
 .versjon .smaa{color:var(--muted);font-size:15px;margin-top:28px}
 .par{position:relative;height:560px}
 .par .telefon{position:absolute;width:270px}
