@@ -4,7 +4,7 @@ Regler (fra Silje):
 - Skriv «jeg/meg», ikke «vi/oss». Trax er et enkeltpersonprosjekt.
 - Norsk: «spor», aldri «gange/gå» om å spore med hunden.
 - Ikke nevn hundens navn eller rase, politiet, tjenesten eller at Silje er hundefører.
-- Sporplaner (versjon 2.6) finnes bare på iPhone foreløpig: merk det «iPhone».
+- Sporplaner (versjon 2.6) og Apple Watch (versjon 2.7) finnes bare på iPhone foreløpig: merk det «iPhone».
 - Ingen påstander vi ikke kan dokumentere.
 
 Bilder: img/app/<språk>/<navn>.webp er skjermbilder fra manualen i appen (Trax/Assets.xcassets/manual-*).
@@ -17,7 +17,7 @@ T["nb"] = dict(
     forside=dict(
         tittel="Trax – sportrening med hund",
         beskrivelse="Trax er en app for iPhone og Android for sportrening med hund. Legg spor med GPS, få varsel ved gjenstandene og se hvor godt hunden holdt sporet.",
-        nyhet_b="Nytt", nyhet="Sporplaner i versjon 2.6",
+        nyhet_b="Nytt", nyhet="Apple Watch og bilde av hunden i versjon 2.7",
         h1=("Følg sporet.", "Se fremgangen."),
         ingress="Trax registrerer sporet mens du legger det, sier fra når hunden nærmer seg gjenstandene, og viser etterpå hvor godt hunden holdt sporet.",
         pris=("149 kr, én gang.", "Ingen abonnement, ingen konto, ingen reklame."),
@@ -70,11 +70,12 @@ T["nb"] = dict(
                 ("Kryss-spor", "Legg et ferskere spor på tvers, med varsel før krysset."),
                 ("IGP-nivå og mal", "Velg nivå fra IGP-V til FH 3, se skritt mot kravet og legg sporet etter en mal på kartet."),
                 ("Blodspor", "Sårleie, blodstopp, vilt og fluktretning, med egne knapper under legging."),
-                ("Sporplaner <span class=\"ios\">iPhone</span>", "Tegn sporet på kartet hjemme og legg det etter planen ute."),
+                ("Sporplaner <span class=\"ios\">iPhone</span>", "Tegn sporet på kartet hjemme, med myke svinger og kryss-spor, og legg det etter planen ute."),
                 ("Hold inne Stopp", "Sporet avsluttes ikke ved et uhell."),
             ]),
             dict(id="spore", tittel="Når hunden sporer", tekst="Hundeføreren følger hunden med telefonen i lomma.", punkter=[
                 ("Talevarsler", "Hør det når du nærmer deg en gjenstand."),
+                ("Låseskjerm og Apple Watch <span class=\"ios\">iPhone</span>", "Se tid, lengde og funn uten å ta fram telefonen, med knapper for Pause og Funnet på låseskjermen."),
                 ("Sportap", "Telefonen vibrerer når dere kommer bort fra sporet."),
                 ("Funn automatisk", "Gjenstanden registreres som funnet når du kommer fram til den."),
                 ("Blindt spor", "Sporet og varslene skjules til du stopper."),
@@ -105,9 +106,17 @@ T["nb"] = dict(
     ),
     nytt=dict(
         tittel="Nytt i Trax",
-        beskrivelse="Hva som er nytt i Trax: Sporplaner i versjon 2.6, ny spordetalj og hundeside i versjon 2.5.",
+        beskrivelse="Hva som er nytt i Trax: Apple Watch og bilde av hunden i versjon 2.7, sporplaner i versjon 2.6 og ny spordetalj og hundeside i versjon 2.5.",
         h1="Nytt i Trax", ingress="Oppdateringene er gratis for alle som har appen.",
         versjoner=[
+            dict(id="versjon-2-7", tittel="Versjon 2.7: Apple Watch og bilde av hunden", dato="Desember 2026 · iPhone",
+                 tekst="Følg sporet på klokka og låseskjermen, gi hver hund sitt eget bilde, og tegn myke svinger og kryss-spor i sporplanene.",
+                 bilder=[],
+                 punkter=[("Bilde av hunden", "Trykk på sirkelen øverst på hundesiden og velg et bilde eller ta et nytt. Trax skjærer bildet til rundt hunden."),
+                          ("Apple Watch", "Mens sporet pågår, ser du tid, lengde og funn i Smart Stack på klokka."),
+                          ("Låseskjermen og Dynamic Island", "Viser nå sportypen, for eksempel «Blodspor · sporing». På blindt spor vises bare antall funn."),
+                          ("Myke svinger i sporplaner", "Gjør hjørnene myke eller vide i stedet for skarpe. Lengdene måles langs buen."),
+                          ("Kryss-spor i sporplaner", "Tegn kryss-spor over sporet og se hvor de krysser. De vises når du legger sporet, og følger med når du deler planen.")]),
             dict(id="versjon-2-6", tittel="Versjon 2.6: Sporplaner", dato="November 2026 · iPhone",
                  tekst="Planlegg sporene på kartet hjemme, og legg dem etter planen ute i terrenget.",
                  bilder=[("plan-list", "Liste over sporplaner gruppert etter treningsdag"), ("plan-draw", "Sporplan tegnet på flyfoto")],
@@ -149,7 +158,7 @@ T["sv"] = dict(
     forside=dict(
         tittel="Trax – spårträning med hund",
         beskrivelse="Trax är en app för iPhone och Android för spårträning med hund. Lägg spår med GPS, få en avisering vid föremålen och se hur bra hunden höll spåret.",
-        nyhet_b="Nytt", nyhet="Spårplaner i version 2.6",
+        nyhet_b="Nytt", nyhet="Apple Watch och bild på hunden i version 2.7",
         h1=("Följ spåret.", "Se framstegen."),
         ingress="Trax registrerar spåret medan du lägger det, säger till när hunden närmar sig föremålen och visar efteråt hur bra hunden höll spåret.",
         pris=("149 kr, en gång.", "Ingen prenumeration, inget konto, ingen reklam."),
@@ -202,11 +211,12 @@ T["sv"] = dict(
                 ("Störspår", "Lägg ett färskare spår på tvären, med en avisering före korsningen."),
                 ("IGP-nivå och mall", "Välj nivå från IGP-V till FH 3, se steg mot kravet och lägg spåret efter en mall på kartan."),
                 ("Viltspår", "Sårbädd, blodavbrott, vilt och flyktriktning, med egna knappar under läggningen."),
-                ("Spårplaner <span class=\"ios\">iPhone</span>", "Rita spåret på kartan hemma och lägg det efter planen ute."),
+                ("Spårplaner <span class=\"ios\">iPhone</span>", "Rita spåret på kartan hemma, med mjuka svängar och störspår, och lägg det efter planen ute."),
                 ("Håll in Stopp", "Spåret avslutas inte av misstag."),
             ]),
             dict(id="spore", tittel="När hunden spårar", tekst="Hundföraren följer hunden med telefonen i fickan.", punkter=[
                 ("Röstaviseringar", "Hör när du närmar dig ett föremål."),
+                ("Låsskärm och Apple Watch <span class=\"ios\">iPhone</span>", "Se tid, längd och fynd utan att ta fram telefonen, med knappar för Pausa och Hittat på låsskärmen."),
                 ("Spårtapp", "Telefonen vibrerar när ni kommer bort från spåret."),
                 ("Fynd automatiskt", "Föremålet registreras som hittat när du kommer fram till det."),
                 ("Okänt spår", "Spåret och aviseringarna döljs tills du stoppar."),
@@ -237,9 +247,17 @@ T["sv"] = dict(
     ),
     nytt=dict(
         tittel="Nyheter i Trax",
-        beskrivelse="Nyheter i Trax: Spårplaner i version 2.6, ny spårdetalj och hundsida i version 2.5.",
+        beskrivelse="Nyheter i Trax: Apple Watch och bild på hunden i version 2.7, spårplaner i version 2.6 och ny spårdetalj och hundsida i version 2.5.",
         h1="Nyheter i Trax", ingress="Uppdateringarna är gratis för alla som har appen.",
         versjoner=[
+            dict(id="versjon-2-7", tittel="Version 2.7: Apple Watch och bild på hunden", dato="December 2026 · iPhone",
+                 tekst="Följ spåret på klockan och låsskärmen, ge varje hund en egen bild och rita mjuka svängar och störspår i spårplanerna.",
+                 bilder=[],
+                 punkter=[("Bild på hunden", "Tryck på cirkeln högst upp på hundsidan och välj en bild eller ta en ny. Trax beskär bilden runt hunden."),
+                          ("Apple Watch", "Medan spåret pågår ser du tid, längd och fynd i Smart Stack på klockan."),
+                          ("Låsskärmen och Dynamic Island", "Visar nu spårtypen, till exempel ”Viltspår · spårning”. På blint spår visas bara antalet fynd."),
+                          ("Mjuka svängar i spårplaner", "Gör hörnen mjuka eller vida i stället för skarpa. Längderna mäts längs bågen."),
+                          ("Störspår i spårplaner", "Rita störspår över spåret och se var de korsar. De visas när du lägger spåret och följer med när du delar planen.")]),
             dict(id="versjon-2-6", tittel="Version 2.6: Spårplaner", dato="November 2026 · iPhone",
                  tekst="Planera spåren på kartan hemma och lägg dem efter planen ute i terrängen.",
                  bilder=[("plan-list", "Lista över spårplaner grupperade efter träningsdag"), ("plan-draw", "Spårplan ritad på flygfoto")],
@@ -281,7 +299,7 @@ T["en"] = dict(
     forside=dict(
         tittel="Trax – tracking training for dogs",
         beskrivelse="Trax is an iPhone and Android app for tracking training with your dog. Lay tracks with GPS, get alerted at each item and see how well your dog held the track.",
-        nyhet_b="New", nyhet="Track plans in version 2.6",
+        nyhet_b="New", nyhet="Apple Watch and dog photos in version 2.7",
         h1=("Follow the track.", "See the progress."),
         ingress="Trax records the track while you lay it, tells you when your dog is getting close to an item, and shows you afterwards how well your dog held the track.",
         pris=("$11.99, once.", "No subscription, no account, no ads."),
@@ -333,11 +351,12 @@ T["en"] = dict(
                 ("Cross tracks", "Lay a fresher track across it, with an alert before the crossing."),
                 ("IGP levels and template", "Pick a level from IGP-V to FH 3, see your steps against the requirement and lay the track by a template on the map."),
                 ("Blood tracks", "Wound beds, blood stops, game and flight direction, with their own buttons while laying."),
-                ("Track plans <span class=\"ios\">iPhone</span>", "Draw the track on the map at home and lay it by the plan outdoors."),
+                ("Track plans <span class=\"ios\">iPhone</span>", "Draw the track on the map at home, with soft corners and cross tracks, and lay it by the plan outdoors."),
                 ("Hold to stop", "The track never ends by accident."),
             ]),
             dict(id="spore", tittel="While your dog is tracking", tekst="The handler follows the dog with the phone in a pocket.", punkter=[
                 ("Voice alerts", "Hear it when you get close to an item."),
+                ("Lock Screen and Apple Watch <span class=\"ios\">iPhone</span>", "See time, length and finds without taking out your phone, with Pause and Found buttons on the Lock Screen."),
                 ("Off track", "The phone vibrates when you leave the track."),
                 ("Automatic finds", "The item is marked as found when you reach it."),
                 ("Blind tracks", "The track and the alerts stay hidden until you stop."),
@@ -368,9 +387,17 @@ T["en"] = dict(
     ),
     nytt=dict(
         tittel="What’s new in Trax",
-        beskrivelse="What’s new in Trax: track plans in version 2.6, a new track detail and the dog page in version 2.5.",
+        beskrivelse="What’s new in Trax: Apple Watch and dog photos in version 2.7, track plans in version 2.6, and a new track detail and the dog page in version 2.5.",
         h1="What’s new in Trax", ingress="Updates are free for everyone who has the app.",
         versjoner=[
+            dict(id="versjon-2-7", tittel="Version 2.7: Apple Watch and a photo of your dog", dato="December 2026 · iPhone",
+                 tekst="Follow the track on your watch and the Lock Screen, give each dog its own photo, and draw soft corners and cross tracks in your track plans.",
+                 bilder=[],
+                 punkter=[("Dog photo", "Tap the circle at the top of the dog page and choose a photo or take a new one. Trax crops it around the dog."),
+                          ("Apple Watch", "While the track is running, you see time, length and finds in the Smart Stack on your watch."),
+                          ("Lock Screen and Dynamic Island", "Now show the track type, for example “Blood track · tracking”. On a blind track only the number of finds is shown."),
+                          ("Soft corners in track plans", "Make corners soft or wide instead of sharp. Lengths are measured along the curve."),
+                          ("Cross tracks in track plans", "Draw cross tracks over the track and see where they cross. They are shown while you lay the track, and are included when you share the plan.")]),
             dict(id="versjon-2-6", tittel="Version 2.6: Track plans", dato="November 2026 · iPhone",
                  tekst="Plan your tracks on the map at home, and lay them by the plan out in the field.",
                  bilder=[("plan-list", "List of track plans grouped by training day"), ("plan-draw", "Track plan drawn on aerial imagery")],
@@ -412,7 +439,7 @@ T["de"] = dict(
     forside=dict(
         tittel="Trax – Fährtentraining für Hunde",
         beskrivelse="Trax ist eine App für iPhone und Android für die Fährtenarbeit mit deinem Hund. Lege Fährten per GPS, erhalte bei jedem Gegenstand eine Meldung und sieh, wie gut dein Hund die Fährte gehalten hat.",
-        nyhet_b="Neu", nyhet="Fährtenpläne in Version 2.6",
+        nyhet_b="Neu", nyhet="Apple Watch und Hundefoto in Version 2.7",
         h1=("Der Fährte folgen.", "Den Fortschritt sehen."),
         ingress="Trax zeichnet die Fährte auf, während du sie legst, meldet sich, wenn dein Hund sich einem Gegenstand nähert, und zeigt dir danach, wie gut er die Fährte gehalten hat.",
         pris=("12,99 €, einmalig.", "Kein Abo, kein Konto, keine Werbung."),
@@ -465,11 +492,12 @@ T["de"] = dict(
                 ("Verleitungsfährten", "Lege eine frischere Fährte quer darüber, mit einer Meldung vor der Kreuzung."),
                 ("IGP-Stufen und Vorlage", "Wähle eine Stufe von IGP-V bis FH 3, sieh die Schritte im Vergleich zur Vorgabe und lege die Fährte nach einer Vorlage auf der Karte."),
                 ("Schweißfährten", "Anschuss, Wundbett, Wild und Fluchtrichtung, mit eigenen Tasten beim Legen."),
-                ("Fährtenpläne <span class=\"ios\">iPhone</span>", "Zeichne die Fährte zu Hause auf der Karte und lege sie draußen nach Plan."),
+                ("Fährtenpläne <span class=\"ios\">iPhone</span>", "Zeichne die Fährte zu Hause auf der Karte, mit weichen Winkeln und Verleitungen, und lege sie draußen nach Plan."),
                 ("Stopp gedrückt halten", "Die Fährte wird nicht aus Versehen beendet."),
             ]),
             dict(id="spore", tittel="Während der Hund arbeitet", tekst="Der Hundeführer folgt dem Hund, das Handy in der Tasche.", punkter=[
                 ("Sprachansagen", "Du hörst es, wenn du dich einem Gegenstand näherst."),
+                ("Sperrbildschirm und Apple Watch <span class=\"ios\">iPhone</span>", "Zeit, Länge und Funde sehen, ohne das Handy herauszuholen, mit Tasten für Pause und Gefunden auf dem Sperrbildschirm."),
                 ("Abkommen von der Fährte", "Das Handy vibriert, wenn ihr von der Fährte abkommt."),
                 ("Funde automatisch", "Der Gegenstand wird als gefunden erfasst, wenn du ihn erreichst."),
                 ("Blindfährten", "Fährte und Meldungen bleiben verborgen, bis du stoppst."),
@@ -500,9 +528,17 @@ T["de"] = dict(
     ),
     nytt=dict(
         tittel="Neu in Trax",
-        beskrivelse="Neu in Trax: Fährtenpläne in Version 2.6, neue Fährtendetails und die Hundeseite in Version 2.5.",
+        beskrivelse="Neu in Trax: Apple Watch und Hundefoto in Version 2.7, Fährtenpläne in Version 2.6, neue Fährtendetails und die Hundeseite in Version 2.5.",
         h1="Neu in Trax", ingress="Die Updates sind für alle, die die App haben, kostenlos.",
         versjoner=[
+            dict(id="versjon-2-7", tittel="Version 2.7: Apple Watch und ein Foto deines Hundes", dato="Dezember 2026 · iPhone",
+                 tekst="Verfolge die Fährte auf der Uhr und dem Sperrbildschirm, gib jedem Hund ein eigenes Foto und zeichne weiche Winkel und Verleitungen in deine Fährtenpläne.",
+                 bilder=[],
+                 punkter=[("Hundefoto", "Tippe oben auf der Hundeseite auf den Kreis und wähle ein Foto oder nimm ein neues auf. Trax schneidet es um den Hund herum zu."),
+                          ("Apple Watch", "Während die Fährte läuft, siehst du Zeit, Länge und Funde im Smart Stack der Uhr."),
+                          ("Sperrbildschirm und Dynamic Island", "Zeigen jetzt die Art, zum Beispiel „Schweißfährte · Ausarbeiten“. Bei einer Blindfährte steht nur die Zahl der Funde."),
+                          ("Weiche Winkel in Fährtenplänen", "Mach Winkel weich oder weit statt spitz. Die Längen werden entlang des Bogens gemessen."),
+                          ("Verleitungen in Fährtenplänen", "Zeichne Verleitungsfährten über die Fährte und sieh, wo sie kreuzen. Sie werden beim Legen gezeigt und beim Teilen des Plans mitgeschickt.")]),
             dict(id="versjon-2-6", tittel="Version 2.6: Fährtenpläne", dato="November 2026 · iPhone",
                  tekst="Plane deine Fährten zu Hause auf der Karte und lege sie draußen im Gelände nach Plan.",
                  bilder=[("plan-list", "Liste der Fährtenpläne nach Trainingstag gruppiert"), ("plan-draw", "Fährtenplan auf dem Luftbild")],

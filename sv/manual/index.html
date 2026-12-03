@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
 <link rel="preload" href="../../fonter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../fonter/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../stil.css?v=3">
+<link rel="stylesheet" href="../../stil.css?v=4">
 <meta name="theme-color" content="#f7f8f5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111713" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
@@ -107,7 +107,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="eyebrow">iOS-app för spårträning</p>
     <h1>Användarmanual</h1>
     <p class="lead">Allt du behöver för att lägga spår, spåra och följa träningen över tid.</p>
-    <p class="updated">Senast uppdaterad: 20. november 2026</p>
+    <p class="updated">Senast uppdaterad: 3. december 2026</p>
     <div class="toc" id="innhold" role="navigation" aria-labelledby="innhold-tittel">
       <p class="eyebrow" id="innhold-tittel">Innehåll</p>
       <ol>
@@ -217,6 +217,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
       <li>Tryck på kartan där spåret ska börja, och sedan där det ska svänga och sluta. Längden på varje sträcka står mitt på sträckan, och längden på hela spåret under kartan.</li>
       <li>Välj ”Föremål” under ”Tryck på kartan lägger till”, och tryck på spåret där föremålen ska ligga. Föremålen hamnar på spårlinjen och numreras i ordning från start. På blodspår kan du också välja sårbädd och vilt.</li>
       <li>Håll inne och dra en punkt eller ett föremål för att flytta det. Tryck på en punkt för att välja den, och på ”Radera punkt” för att ta bort den. ”Ångra” tar tillbaka den senaste ändringen.</li>
+      <li>Vill du ha en mjuk sväng i stället för en skarp vinkel, trycker du på punkten och väljer ”Mjuk” eller ”Vid” vid ”Sväng”. Spåret följer då en båge genom hörnet, och längderna mäts längs bågen. Punkten blir ett litet, streckat handtag utanför bågen som du drar i som förut. ”Runda av alla hörn” i menyn uppe till höger gör alla svängar mjuka på en gång.</li>
       <li>Tryck på ”Spara”. Ge planen ett namn, välj eller skriv en grupp, välj spårtyp och skriv gärna ett meddelande till den som ska lägga spåret. ”Spara” i bladet sparar planen och tar dig tillbaka till listan.</li>
     </ol>
     <figure class="shot"><img src="../../img/manual/manual-plan-draw-sv.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Planen ritas på kartan, med längden på varje sträcka och föremålen numrerade från start.</figcaption></figure>
@@ -226,7 +227,8 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <figure class="shot"><img src="../../img/manual/manual-plan-list-sv.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Ett kort för varje grupp, med alla planer på samma karta.</figcaption></figure>
     <p>Lägg spår efter planen: tryck på ”Lägg” i listan, eller ”Lägg spår efter planen” när planen är öppen. ”Lägg spår” öppnas med planens spårtyp, och planen visas streckad på kartan med längderna och föremålen. De andra planerna i samma grupp visas svagare, bara så att du ser var de ska ligga. På satellit är planen orange och de andra vita. Innan du trycker på ”Start” visar ett kort överst planens namn, längden, avståndet till start och meddelandet. När spåret sparas föreslås planens namn, och planen märks ”Lagt” med datum i listan.</p>
     <figure class="shot"><img src="../../img/manual/manual-plan-lay-sv.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Spåret läggs efter planen. Planen visas streckad, och kortet överst visar längden och hur långt det är till start.</figcaption></figure>
-    <p>Dela plan: ”Till en annan Trax-användare” skickar planen som en fil som öppnas i Trax och hamnar i Spårplaner hos mottagaren. ”Som GPX till andra kartappar” skickar spåret som rutt och föremålen som punkter. Planerna ingår i säkerhetskopian.</p>
+    <p>Störspår i planen: när spåret är ritat väljer du ”Störspår” under ”Tryck på kartan lägger till”. Tryck där störspåret ska börja, och sedan över spåret där det ska gå. Störspåret visas streckat i störspårsfärgen, med S1 vid starten och ett kryss där det korsar spåret. Under kartan står längden och hur många gånger det korsar. Tryck ”Nytt störspår” för att rita ett till. Tryck på en punkt i ett störspår för att dra den, radera punkten eller radera hela störspåret. När spåret läggs efter planen visas störspåren och korsningarna på kartan, så du ser var de ska gå över spåret. På IGP-spår kan du trycka ”Korsar här” där. När spåret är lagt trycker du ”Lägg störspår” i spåret: störspåret från planen visas streckat, och längst ner står hur långt det är till start (se ”Störspår”).</p>
+    <p>Dela plan: ”Till en annan Trax-användare” skickar planen som en fil som öppnas i Trax och hamnar i Spårplaner hos mottagaren. ”Som GPX till andra kartappar” skickar spåret som rutt och föremålen som punkter. Avrundade hörn följer med som bågar, så de syns i andra kartappar också, och störspåren följer med som egna rutter. Planerna ingår i säkerhetskopian.</p>
     <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p><span class="sr">Tips: </span>Planen är en riktlinje. Lägg spåret efter terrängen, och använd de streckade linjerna för att hålla spåren isär.</p></div>
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
@@ -361,7 +363,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p>Innan du startar visar fältet högst upp hur gammalt spåret är, hur långt det är och hur många föremål det har. Under spårningen visar det tid, hur långt ni har spårat och hur många föremål som har hittats. Tryck på fältet för att se spårets ålder. Om GPS-signalen är svag visas samma ruta som när du lägger ett spår.</p>
     <p>När du trycker på ”Starta” zoomar kartan in på dig, till samma vy varje gång. Kartan följer dig under spårningen, och om du zoomar in eller ut behåller kartan den zoom du valde. Kartmenyn överst bland kartknapparna har vanlig karta, topo (bara i Norge), satellit och nattläge, och N-knappen växlar mellan norr uppåt och en karta som vrider sig efter din riktning. Pilen ovanför kartknapparna visar vinden när hunden startade spåret.</p>
     <p>Om du kommer för långt från det lagda spåret vibrerar telefonen och kortet ”Tappat spåret” visas högst upp med hur långt bort du är. Kortet försvinner när du är tillbaka på spåret, eller när du trycker på krysset. Läs mer om detta och de andra aviseringarna i ”Aviseringar och röstaviseringar”.</p>
-    <p>Registreringen fortsätter när skärmen är låst eller du byter app. Spåret visas på låsskärmen och i Dynamic Island, och på låsskärmen kan du trycka på ”Pausa”, ”Fortsätt” och ”Hittat”.</p>
+    <p>Registreringen fortsätter när skärmen är låst eller du byter app. Spåret visas på låsskärmen och i Dynamic Island, och på låsskärmen kan du trycka på ”Pausa”, ”Fortsätt” och ”Hittat”. Överst står spårtypen, till exempel ”Viltspår · spårning” eller ”Föremålssök · sök”. På okänt spår visas bara antal hittade, inte hur många föremål det finns. Har du Apple Watch visas spåret också i Smart Stack på klockan, med tid, längd och hittade.</p>
     <p>Om du trycker på bakåtpilen efter att du har startat frågar appen ”Avsluta hundens spår?”. Du kan stoppa och spara, pausa spåret eller välja ”Släng hundens spår”. Ett pausat spår fortsätter när du öppnar spåret igen. ”Släng hundens spår” raderar bara det ni har spårat. Spåret som lades finns kvar under ”Redo att spåra”.</p>
     <p>Om appen stängs mitt under ett spår, till exempel för att telefonens batteri tog slut, har spåret sparats löpande. Spåret finns under ”Redo att spåra” med ”Spåret pågår”. Öppna spåret och tryck på ”Fortsätt”, så fortsätter spåret från paus. Tiden som appen var stängd räknas inte in i tidsåtgången.</p>
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
@@ -626,6 +628,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p>När du har registrerat hundar väljer du hund när du startar ett spår. Spårläggaren kan välja vem spåret är lagt för (se ”Spara spåret”), och då är den hunden förvald. Har du bara en hund är den förvald. Hunden visas i spåröversikten och i PDF-rapporten.</p>
     <p>Du kan byta hund i efterhand i spåröversikten. På sidan ”Avslutade spår” (tryck på ”Visa alla” på hemskärmen) kan du visa spåren för en hund i taget med knapparna överst.</p>
     <p>Hundsidan: Tryck på tassen överst på hemskärmen. Har du flera hundar väljer du hund med knapparna överst. Har hunden spårat flera spårtyper väljer du spårtyp under, och är IGP-spåren lagda för flera nivåer visas också knappar för nivå. Överst står hur många spår hunden har spårat och när det senaste spåret var.</p>
+    <p>Bild på hunden: Tryck på cirkeln med initialen överst på hundsidan, eller på ⋯ och ”Lägg till bild”. Välj ”Välj från Bilder” eller ”Ta bild”. Trax beskär bilden till en cirkel runt hunden. Bilden visas överst på hundsidan och i hundknappen när hunden är vald. Tryck på bilden för att byta den eller välja ”Ta bort bilden”. Du kan också göra det under Inställningar › Mina hundar: tryck på ”…” vid hunden. Bilden ingår i säkerhetskopian.</p>
     <p>Under finns fyra nyckeltal: ”spår totalt”, ”senaste 30 dagarna”, ”föremål hittade” och ”på spåret” (genomsnittet av hur stor del av varje spår som låg inom gränsen för avvikelse), och sedan rutorna ”Mål”, ”Träningsmoment” och ”Utveckling”. Längst ner öppnar ”Se … spår” sidan ”Avslutade spår” med hunden och spårtypen valda. Dokumentknappen överst skapar PDF för hunden (se ”PDF-rapport”), och ⋯ har ”Lägg till hund” och ”Mina hundar”.</p>
     <figure class="shot"><img src="../../img/manual/manual-dogpage-sv.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Hundsidan med nyckeltal, mål och utveckling.</figcaption></figure>
     <p>”Utveckling” är ett diagram över hundens avslutade spår över tid. Välj vad diagrammet ska visa: ”Hittade”, ”På spåret” eller ”Längd”, eller under ”Mer”: ”Spårets ålder”, ”Betyg”, ”Blod” (blodmängd per 100 meter, när hunden har minst två viltspår med blodmängd) eller ”Mat” (maten på IGP-spår, när hunden har minst två IGP-spår med mat vald). Diagrammet visas när hunden har minst två spår. Saknar spåren värdet du har valt står det att det finns för få spår för att visa ett diagram.</p>
@@ -729,7 +732,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <a href="../../sv/integritet/">Integritet</a>
   </div>
 </div></footer>
-<script src="../../side.js?v=3" defer></script>
+<script src="../../side.js?v=4" defer></script>
 <script data-goatcounter="https://trax-dogtracking.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

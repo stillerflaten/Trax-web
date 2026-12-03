@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
 <link rel="preload" href="../../fonter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../fonter/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../stil.css?v=3">
+<link rel="stylesheet" href="../../stil.css?v=4">
 <meta name="theme-color" content="#f7f8f5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111713" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
@@ -107,7 +107,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="eyebrow">iOS app for tracking training</p>
     <h1>User manual</h1>
     <p class="lead">Everything you need to lay tracks, walk them and follow your training over time.</p>
-    <p class="updated">Last updated: 20 November 2026</p>
+    <p class="updated">Last updated: 3 December 2026</p>
     <div class="toc" id="innhold" role="navigation" aria-labelledby="innhold-tittel">
       <p class="eyebrow" id="innhold-tittel">Contents</p>
       <ol>
@@ -217,6 +217,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
       <li>Tap the map where the track should start, and then where it should turn and end. The length of each leg is shown in the middle of the leg, and the length of the whole track below the map.</li>
       <li>Choose “Item” under “Tapping the map adds”, and tap the track where the items should be. Items snap to the track line and are numbered in order from the start. On blood tracks you can also choose wound bed and game.</li>
       <li>Touch and hold a point or an item and drag it to move it. Tap a point to select it, and “Delete point” to remove it. “Undo” takes back the last change.</li>
+      <li>For a soft turn instead of a sharp angle, tap the point and choose “Soft” or “Wide” next to “Corner”. The track then follows a curve through the corner, and the lengths are measured along the curve. The point becomes a small dashed handle outside the curve that you drag as before. “Round all corners” in the menu at the top right makes all the turns soft at once.</li>
       <li>Tap “Save”. Give the plan a name, choose or type a group, choose the track type and add a note for whoever lays the track, if you like. “Save” in the sheet saves the plan and takes you back to the list.</li>
     </ol>
     <figure class="shot"><img src="../../img/manual/manual-plan-draw-en.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>The plan is drawn on the map, with the length of each leg and the items numbered from the start.</figcaption></figure>
@@ -226,7 +227,8 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <figure class="shot"><img src="../../img/manual/manual-plan-list-en.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>One card per group, with all the plans on the same map.</figcaption></figure>
     <p>Lay a track from a plan: tap “Lay” in the list, or “Lay track from plan” when the plan is open. “Lay track” opens with the plan’s track type, and the plan is shown dashed on the map with the lengths and items. The other plans in the same group are shown fainter, just so you see where they go. On satellite the plan is orange and the others white. Before you tap “Start”, a card at the top shows the plan’s name, the length, the distance to the start and the note. When the track is saved, the plan’s name is suggested, and the plan is marked “Laid” with the date in the list.</p>
     <figure class="shot"><img src="../../img/manual/manual-plan-lay-en.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Laying the track from the plan. The plan is shown dashed, and the card at the top shows the length and the distance to the start.</figcaption></figure>
-    <p>Share plan: “To another Trax user” sends the plan as a file that opens in Trax and ends up in Track plans for the recipient. “As GPX for other map apps” sends the track as a route and the items as waypoints. Plans are included in the backup.</p>
+    <p>Cross tracks in the plan: once the track is drawn, choose “Cross track” under “Tapping the map adds”. Tap where the cross track should start, then across the track where it should go. The cross track is shown dashed in the cross-track colour, with C1 at the start and a cross where it crosses the track. Below the map you see its length and how many times it crosses. Tap “New cross track” to draw another one. Tap a point in a cross track to drag it, delete the point or delete the whole cross track. When you lay the track from the plan, the cross tracks and crossings are shown on the map, so you can see where they will cross the track. On IGP tracks you can tap “Crosses here” there. When the track is laid, tap “Lay cross track” in the track: the cross track from the plan is shown dashed, and the bottom panel shows the distance to its start (see “Cross tracks”).</p>
+    <p>Share plan: “To another Trax user” sends the plan as a file that opens in Trax and ends up in Track plans for the recipient. “As GPX for other map apps” sends the track as a route and the items as waypoints. Rounded corners are included as curves, so other map apps show them too, and cross tracks are included as separate routes. Plans are included in the backup.</p>
     <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p><span class="sr">Tip: </span>The plan is a guide. Lay the track to suit the terrain, and use the dashed lines to keep the tracks apart.</p></div>
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
@@ -361,7 +363,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p>Before you start, the panel at the top shows how old the track is, how long it is and how many items it has. While walking, it shows time, how far you have walked and how many items have been found. Tap the panel to see the lie time. If the GPS signal is weak, the same box is shown as when you lay a track.</p>
     <p>When you tap “Start”, the map zooms in on you, to the same view every time. The map follows you as you walk, and if you zoom in or out, the map keeps the zoom you chose. The map menu at the top of the map buttons has the standard map, topo (Norway only), satellite and night mode, and the N button switches between north up and a map that turns with your direction. The arrow above the map buttons shows the wind when the dog started the track.</p>
     <p>If you get too far from the laid track, the phone vibrates and the “Track lost” card appears at the top with how far away you are. The card disappears when you are back on the track, or when you tap the cross. Read more about this and the other alerts in “Alerts and voice alerts”.</p>
-    <p>Recording continues when the screen is locked or you switch apps. The walk is shown on the lock screen and in the Dynamic Island, and on the lock screen you can tap “Pause”, “Resume” and “Found”.</p>
+    <p>Recording continues when the screen is locked or you switch apps. The walk is shown on the lock screen and in the Dynamic Island, and on the lock screen you can tap “Pause”, “Resume” and “Found”. The track type is shown at the top, for example “Blood track · tracking” or “Article search · searching”. On a blind track only the number of finds is shown, not how many items there are. If you have an Apple Watch, the track is also shown in the Smart Stack on the watch, with time, length and finds.</p>
     <p>If you tap the back arrow after you have started, the app asks “End the dog track?”. You can stop and save, pause the walk or choose “Discard dog track”. A paused walk continues when you open the track again. “Discard dog track” only deletes what you have walked. The track that was laid stays under “Ready to walk”.</p>
     <p>If the app stops in the middle of a walk, for example because the phone ran out of battery, the walk has been saved along the way. The track is listed under “Ready to walk” with “Walk in progress”. Open the track and tap “Continue”, and the walk continues from pause. The time the app was stopped is not counted in the time spent.</p>
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
@@ -626,6 +628,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p>Once you have registered dogs, you choose the dog when you start walking a track. The track layer can choose who the track is laid for (see “Saving the track”), and then that dog is chosen for you. If you only have one dog, it is chosen for you. The dog is shown in the track overview and in the PDF report.</p>
     <p>You can change the dog afterwards in the track overview. On the “Completed tracks” page (tap “See all” on the home screen) you can show the tracks of one dog at a time with the buttons at the top.</p>
     <p>The dog page: Tap the paw at the top of the home screen. If you have several dogs, choose the dog with the buttons at the top. If the dog has walked several track types, choose the type below, and if the IGP tracks were laid for several levels, level buttons appear too. At the top it says how many tracks the dog has walked and when the last track was.</p>
+    <p>Photo of the dog: Tap the circle with the initial at the top of the dog page, or tap ⋯ and “Add photo”. Choose “Choose from Photos” or “Take photo”. Trax crops the photo to a circle around the dog. The photo is shown at the top of the dog page and in the dog button when the dog is selected. Tap the photo to change it or choose “Remove photo”. You can also do this under Settings › My dogs: tap “…” next to the dog. The photo is included in the backup.</p>
     <p>Below are four key figures: “tracks in total”, “last 30 days”, “items found” and “on track” (the average share of each track that was within the deviation limit), followed by the boxes “Goals”, “Training elements” and “Progress”. At the bottom, “See …’s tracks” opens the “Completed tracks” page with the dog and track type chosen. The document button at the top creates a PDF for the dog (see “PDF report”), and ⋯ has “Add dog” and “My dogs”.</p>
     <figure class="shot"><img src="../../img/manual/manual-dogpage-en.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>The dog page with key figures, goals and progress.</figcaption></figure>
     <p>“Progress” is a chart of the dog’s completed tracks over time. Choose what the chart shows: “Found”, “On track” or “Length”, or under “More”: “Track age” (lie time), “Rating”, “Blood” (blood amount per 100 metres, when the dog has at least two blood tracks with a blood amount) or “Food” (the food on IGP tracks, when the dog has at least two IGP tracks with food set). The chart appears once the dog has at least two tracks. If the tracks lack the value you chose, it says there are too few tracks to show a chart.</p>
@@ -729,7 +732,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <a href="../../en/privacy/">Privacy</a>
   </div>
 </div></footer>
-<script src="../../side.js?v=3" defer></script>
+<script src="../../side.js?v=4" defer></script>
 <script data-goatcounter="https://trax-dogtracking.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

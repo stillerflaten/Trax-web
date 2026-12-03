@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <link rel="preload" href="../fonter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonter/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../stil.css?v=3">
+<link rel="stylesheet" href="../stil.css?v=4">
 <meta name="theme-color" content="#f7f8f5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111713" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
@@ -107,7 +107,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="eyebrow">iOS-app for sportrening</p>
     <h1>Brukermanual</h1>
     <p class="lead">Alt du trenger for å legge spor, gå spor og følge treningen over tid.</p>
-    <p class="updated">Sist oppdatert: 20. november 2026</p>
+    <p class="updated">Sist oppdatert: 3. desember 2026</p>
     <div class="toc" id="innhold" role="navigation" aria-labelledby="innhold-tittel">
       <p class="eyebrow" id="innhold-tittel">Innhold</p>
       <ol>
@@ -217,6 +217,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
       <li>Trykk på kartet der sporet skal starte, og videre der det skal svinge og slutte. Lengden på hver strekning står midt på strekningen, og lengden på hele sporet står under kartet.</li>
       <li>Velg «Gjenstand» under «Trykk på kartet legger til», og trykk på sporet der gjenstandene skal ligge. Gjenstandene legger seg på sporlinja og nummereres i rekkefølge fra start. På blodspor kan du også velge sårleie og vilt.</li>
       <li>Hold inne og dra et punkt eller en gjenstand for å flytte det. Trykk på et punkt for å velge det, og «Slett punkt» for å fjerne det. «Angre» tar tilbake siste endring.</li>
+      <li>Vil du ha en myk sving i stedet for en skarp vinkel, trykker du på knekkpunktet og velger «Myk» eller «Vid» ved «Sving». Sporet følger da en bue gjennom hjørnet, og lengdene måles langs buen. Punktet blir et lite, stiplet håndtak utenfor buen som du drar i som før. «Rund av alle hjørner» i menyen øverst til høyre gjør alle svingene myke på én gang.</li>
       <li>Trykk «Lagre». Gi planen et navn, velg eller skriv en gruppe, velg sportype og skriv gjerne en beskjed til den som skal legge sporet. «Lagre» i arket lagrer planen og tar deg tilbake til lista.</li>
     </ol>
     <figure class="shot"><img src="../img/manual/manual-plan-draw.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Planen tegnes på kartet, med lengden på hver strekning og gjenstandene nummerert fra start.</figcaption></figure>
@@ -226,7 +227,8 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <figure class="shot"><img src="../img/manual/manual-plan-list.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Ett kort for hver gruppe, med alle planene på samme kart.</figcaption></figure>
     <p>Legg spor etter planen: trykk «Legg» i lista, eller «Legg spor etter planen» når planen er åpen. «Legg spor» åpner med planens sportype, og planen vises stiplet på kartet med lengdene og gjenstandene. De andre planene i samme gruppe vises svakere, bare så du ser hvor de skal ligge. På satellitt er planen oransje og de andre hvite. Før du trykker «Start», viser et kort øverst navnet på planen, lengden, hvor langt det er til start og beskjeden. Når sporet lagres, foreslås planens navn, og planen får «Lagt» med dato i lista.</p>
     <figure class="shot"><img src="../img/manual/manual-plan-lay.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Sporet legges etter planen. Planen vises stiplet, og kortet øverst viser lengden og hvor langt det er til start.</figcaption></figure>
-    <p>Del plan: «Til en annen Trax-bruker» sender planen som en fil som åpnes i Trax og havner i Sporplaner hos mottakeren. «Som GPX til andre kartapper» sender sporet som rute og gjenstandene som punkter. Planene er med i sikkerhetskopien.</p>
+    <p>Kryss-spor i planen: når sporet er tegnet, velger du «Kryss-spor» under «Trykk på kartet legger til». Trykk der kryss-sporet skal starte, og videre over sporet der det skal gå. Kryss-sporet vises stiplet i kryss-sporfargen, med K1 ved starten og et kryss der det krysser sporet. Under kartet står lengden og hvor mange ganger det krysser. Trykk «Nytt kryss-spor» for å tegne ett til. Trykk på et punkt i et kryss-spor for å dra det, slette punktet eller slette hele kryss-sporet. Når sporet legges etter planen, vises kryss-sporene og kryssene på kartet, så du ser hvor de skal gå over sporet. På IGP-spor kan du trykke «Krysser her» der. Når sporet er lagt, trykker du «Legg kryss-spor» i sporet: kryss-sporet fra planen vises stiplet, og nederst står hvor langt det er til start (se «Kryss-spor»).</p>
+    <p>Del plan: «Til en annen Trax-bruker» sender planen som en fil som åpnes i Trax og havner i Sporplaner hos mottakeren. «Som GPX til andre kartapper» sender sporet som rute og gjenstandene som punkter. Avrundede hjørner kommer med som buer, så de vises i andre kartapper også, og kryss-sporene kommer med som egne ruter. Planene er med i sikkerhetskopien.</p>
     <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p><span class="sr">Tips: </span>Planen er en rettesnor. Legg sporet etter terrenget, og bruk de stiplede linjene til å holde sporene fra hverandre.</p></div>
     <p class="back"><a href="#innhold">↑ Til innholdet</a></p>
   </section>
@@ -361,7 +363,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p>Før du starter, viser feltet øverst hvor gammelt sporet er, hvor langt det er og hvor mange gjenstander det har. Under sporet viser det tid, hvor langt du har gått og hvor mange gjenstander som er funnet. Liggetiden ser du ved å trykke på feltet. Er GPS-signalet svakt, vises samme boks som når du legger spor.</p>
     <p>Når du trykker «Start», zoomer kartet inn på deg med samme utsnitt hver gang. Kartet følger deg mens du går, og zoomer du inn eller ut, beholder kartet zoomen du valgte. Kartmenyen øverst i kartknappene har vanlig kart, topo (bare i Norge), satellitt og nattmodus, og N-knappen bytter mellom nord opp og et kart som snur seg etter retningen din. Pila over kartknappene viser vinden da hunden startet sporet.</p>
     <p>Kommer du for langt fra det lagte sporet, vibrerer telefonen og kortet «Sportap» vises øverst med hvor langt unna du er. Kortet forsvinner når du er tilbake på sporet, eller når du trykker på krysset. Les mer om dette og de andre varslene i «Varsler og talevarsler».</p>
-    <p>Opptaket fortsetter når skjermen er låst eller du bytter app. Sporet vises på låseskjermen og i Dynamic Island, og på låseskjermen kan du trykke «Pause», «Fortsett» og «Funnet».</p>
+    <p>Opptaket fortsetter når skjermen er låst eller du bytter app. Sporet vises på låseskjermen og i Dynamic Island, og på låseskjermen kan du trykke «Pause», «Fortsett» og «Funnet». Øverst står sportypen, for eksempel «Blodspor · sporing» eller «Feltsøk · søk». På blindt spor vises bare antall funn, ikke hvor mange gjenstander det er. Har du Apple Watch, vises sporet også i Smart Stack på klokka, med tid, lengde og funn.</p>
     <p>Trykker du på tilbakepila etter at du har startet, kommer spørsmålet «Avslutte hundesporet?». Du kan stoppe og lagre, sette sporet på pause eller velge «Forkast hundespor». Står sporet på pause, fortsetter du det ved å åpne sporet igjen. «Forkast hundespor» sletter bare det du har gått. Sporet sporleggeren la, blir liggende under «Klare spor».</p>
     <p>Stopper appen midt i et spor, for eksempel fordi telefonen gikk tom for strøm, er sporet lagret underveis. Det står under «Klare spor» med «Spor pågår». Åpne sporet og trykk «Fortsett», så fortsetter sporet fra pause. Tiden appen var stoppet, regnes ikke med i tiden brukt.</p>
     <p class="back"><a href="#innhold">↑ Til innholdet</a></p>
@@ -629,6 +631,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p>Når du har registrert hunder, velger du hund når du starter å gå et spor. Sporleggeren kan velge hvem sporet er lagt for (se «Lagre sporet»), og da er den hunden valgt på forhånd. Har du bare én hund, er den valgt på forhånd. Hunden vises i sporoversikten og i PDF-rapporten.</p>
     <p>Hunden kan byttes etterpå i sporoversikten. På siden «Fullførte spor» (trykk «Se alle» på hjem-skjermen) kan du vise sporene til én hund om gangen med knappene øverst.</p>
     <p>Hundesiden: Trykk på poten øverst på hjem-skjermen. Har du flere hunder, velger du hund med knappene øverst. Har hunden gått flere sportyper, velger du sportype under, og er IGP-sporene lagt for flere nivåer, kommer også knapper for nivå. Øverst står hvor mange spor hunden har gått og når siste spor var.</p>
+    <p>Bilde av hunden: Trykk på sirkelen med forbokstaven øverst på hundesiden, eller på ⋯ og «Legg til bilde». Velg «Velg fra Bilder» eller «Ta bilde». Trax skjærer bildet til en sirkel rundt hunden. Bildet vises øverst på hundesiden og i hundeknappen når hunden er valgt. Trykk på bildet for å bytte det eller velge «Fjern bildet». Du kan også gjøre det under Innstillinger › Mine hunder: trykk på «…» ved hunden. Bildet er med i sikkerhetskopien.</p>
     <p>Under står fire nøkkeltall: «spor totalt», «siste 30 dager», «gjenstander funnet» og «på sporet» (snittet av hvor stor del av hvert spor som var innenfor grensen for avvik), og så boksene «Mål», «Treningsmomenter» og «Utvikling». Nederst åpner «Se sporene til …» siden «Fullførte spor» med hunden og sportypen valgt. Dokumentknappen øverst lager PDF for hunden (se «PDF-rapport»), og ⋯ har «Legg til hund» og «Mine hunder».</p>
     <figure class="shot"><img src="../img/manual/manual-dogpage.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Hundesiden med nøkkeltall, mål og utvikling.</figcaption></figure>
     <p>«Utvikling» er en graf over hundens fullførte spor over tid. Velg hva grafen skal vise: «Funnet», «På sporet» eller «Lengde», eller under «Mer»: «Sporalder» (liggetid), «Karakter», «Blod» (blodmengde per 100 meter, når hunden har minst to blodspor med blodmengde) eller «Mat» (maten i IGP-spor, når hunden har minst to IGP-spor med mat valgt). Grafen kommer når hunden har minst to spor. Mangler sporene verdien du har valgt, står det at det er for få spor til å vise en graf.</p>
@@ -732,7 +735,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <a href="../personvern/">Personvern</a>
   </div>
 </div></footer>
-<script src="../side.js?v=3" defer></script>
+<script src="../side.js?v=4" defer></script>
 <script data-goatcounter="https://trax-dogtracking.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
