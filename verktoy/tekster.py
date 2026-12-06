@@ -4,7 +4,7 @@ Regler (fra Silje):
 - Skriv «jeg/meg», ikke «vi/oss». Trax er et enkeltpersonprosjekt.
 - Norsk: «spor», aldri «gange/gå» om å spore med hunden.
 - Ikke nevn hundens navn eller rase, politiet, tjenesten eller at Silje er hundefører.
-- Sporplaner (versjon 2.6) og Apple Watch (versjon 2.7) finnes bare på iPhone foreløpig: merk det «iPhone».
+- Sporplaner (versjon 2.6), Apple Watch (versjon 2.7) og notat under sporlegging (versjon 2.7.2) finnes bare på iPhone foreløpig: merk det «iPhone».
 - Ingen påstander vi ikke kan dokumentere.
 
 Bilder: img/app/<språk>/<navn>.webp er skjermbilder fra manualen i appen (Trax/Assets.xcassets/manual-*).
@@ -17,7 +17,7 @@ T["nb"] = dict(
     forside=dict(
         tittel="Trax – sportrening med hund",
         beskrivelse="Trax er en app for iPhone og Android for sportrening med hund. Legg spor med GPS, få varsel ved gjenstandene og se hvor godt hunden holdt sporet.",
-        nyhet_b="Nytt", nyhet="Apple Watch og bilde av hunden i versjon 2.7",
+        nyhet_b="Nytt", nyhet="Notat og bilde under sporlegging i versjon 2.7.2",
         h1=("Følg sporet.", "Se fremgangen."),
         ingress="Trax registrerer sporet mens du legger det, sier fra når hunden nærmer seg gjenstandene, og viser etterpå hvor godt hunden holdt sporet.",
         pris=("149 kr, én gang.", "Ingen abonnement, ingen konto, ingen reklame."),
@@ -70,6 +70,7 @@ T["nb"] = dict(
                 ("Kryss-spor", "Legg et ferskere spor på tvers, med varsel før krysset."),
                 ("IGP-nivå og mal", "Velg nivå fra IGP-V til FH 3, se skritt mot kravet og legg sporet etter en mal på kartet."),
                 ("Blodspor", "Sårleie, blodstopp, vilt og fluktretning, med egne knapper under legging."),
+                ("Notat og bilde <span class=\"ios\">iPhone</span>", "Skriv et notat eller ta et bilde der du står, for eksempel ved en vinkel. Det vises på kartet når hunden sporer."),
                 ("Sporplaner <span class=\"ios\">iPhone</span>", "Tegn sporet på kartet hjemme, med myke svinger og kryss-spor, og legg det etter planen ute."),
                 ("Hold inne Stopp", "Sporet avsluttes ikke ved et uhell."),
             ]),
@@ -106,9 +107,17 @@ T["nb"] = dict(
     ),
     nytt=dict(
         tittel="Nytt i Trax",
-        beskrivelse="Hva som er nytt i Trax: Apple Watch og bilde av hunden i versjon 2.7, sporplaner i versjon 2.6 og ny spordetalj og hundeside i versjon 2.5.",
+        beskrivelse="Hva som er nytt i Trax: notat og bilde under sporlegging i versjon 2.7.2, Apple Watch og bilde av hunden i versjon 2.7, sporplaner i versjon 2.6 og ny spordetalj og hundeside i versjon 2.5.",
         h1="Nytt i Trax", ingress="Oppdateringene er gratis for alle som har appen.",
         versjoner=[
+            dict(id="versjon-2-7-2", tittel="Versjon 2.7.2: Notat og bilde under sporlegging", dato="Desember 2026 · iPhone",
+                 tekst="Husk nøyaktig hvor vinklene og gjenstandene ligger, også når hunden skal spore flere timer senere.",
+                 bilder=[],
+                 punkter=[("Notat der du står", "Trykk «Notat» mens du legger sporet og skriv for eksempel «vinkel til høyre for gresstuen». Notatet lagres der du står. Knappen finnes på alle sportyper."),
+                          ("Bilde av stedet", "Ta et bilde eller velg et fra kamerarullen i samme notat."),
+                          ("På kartet og i spordetaljen", "Notatene vises på kartet når sporet startes, og under «Notater fra sporleggingen» i spordetaljen. Trykk på et notat for å se bildet."),
+                          ("Følger med sporet", "Notater og bilder er med når du sender sporet til en annen Trax-bruker.")],
+                 smaa="Versjon 2.7.1 og 2.7.2 har også et par mindre forbedringer: du kan flytte og zoome bildet av hunden så hele hunden får plass i sirkelen, og toppen på hjemskjermen, Fullførte spor og hundesiden er nå én sammenhengende grønn flate på iOS 26 og nyere."),
             dict(id="versjon-2-7", tittel="Versjon 2.7: Apple Watch og bilde av hunden", dato="Desember 2026 · iPhone",
                  tekst="Følg sporet på klokka og låseskjermen, gi hver hund sitt eget bilde, og tegn myke svinger og kryss-spor i sporplanene.",
                  bilder=[],
@@ -158,7 +167,7 @@ T["sv"] = dict(
     forside=dict(
         tittel="Trax – spårträning med hund",
         beskrivelse="Trax är en app för iPhone och Android för spårträning med hund. Lägg spår med GPS, få en avisering vid föremålen och se hur bra hunden höll spåret.",
-        nyhet_b="Nytt", nyhet="Apple Watch och bild på hunden i version 2.7",
+        nyhet_b="Nytt", nyhet="Anteckning och foto under spårläggningen i version 2.7.2",
         h1=("Följ spåret.", "Se framstegen."),
         ingress="Trax registrerar spåret medan du lägger det, säger till när hunden närmar sig föremålen och visar efteråt hur bra hunden höll spåret.",
         pris=("149 kr, en gång.", "Ingen prenumeration, inget konto, ingen reklam."),
@@ -211,6 +220,7 @@ T["sv"] = dict(
                 ("Störspår", "Lägg ett färskare spår på tvären, med en avisering före korsningen."),
                 ("IGP-nivå och mall", "Välj nivå från IGP-V till FH 3, se steg mot kravet och lägg spåret efter en mall på kartan."),
                 ("Viltspår", "Sårbädd, blodavbrott, vilt och flyktriktning, med egna knappar under läggningen."),
+                ("Anteckning och foto <span class=\"ios\">iPhone</span>", "Skriv en anteckning eller ta ett foto där du står, till exempel vid en vinkel. Den visas på kartan när hunden spårar."),
                 ("Spårplaner <span class=\"ios\">iPhone</span>", "Rita spåret på kartan hemma, med mjuka svängar och störspår, och lägg det efter planen ute."),
                 ("Håll in Stopp", "Spåret avslutas inte av misstag."),
             ]),
@@ -247,9 +257,17 @@ T["sv"] = dict(
     ),
     nytt=dict(
         tittel="Nyheter i Trax",
-        beskrivelse="Nyheter i Trax: Apple Watch och bild på hunden i version 2.7, spårplaner i version 2.6 och ny spårdetalj och hundsida i version 2.5.",
+        beskrivelse="Nyheter i Trax: anteckning och foto under spårläggningen i version 2.7.2, Apple Watch och bild på hunden i version 2.7, spårplaner i version 2.6 och ny spårdetalj och hundsida i version 2.5.",
         h1="Nyheter i Trax", ingress="Uppdateringarna är gratis för alla som har appen.",
         versjoner=[
+            dict(id="versjon-2-7-2", tittel="Version 2.7.2: Anteckning och foto under spårläggningen", dato="December 2026 · iPhone",
+                 tekst="Kom ihåg exakt var vinklarna och föremålen ligger, även när hunden ska spåra flera timmar senare.",
+                 bilder=[],
+                 punkter=[("Anteckning där du står", "Tryck på ”Anteckning” medan du lägger spåret och skriv till exempel ”vinkel till höger om grästuvan”. Anteckningen sparas där du står. Knappen finns på alla spårtyper."),
+                          ("Foto av platsen", "Ta ett foto eller välj ett från kamerarullen i samma anteckning."),
+                          ("På kartan och i spårdetaljen", "Anteckningarna visas på kartan när spåret startas, och under ”Anteckningar från spårläggningen” i spårdetaljen. Tryck på en anteckning för att se fotot."),
+                          ("Följer med spåret", "Anteckningar och foton följer med när du skickar spåret till en annan Trax-användare.")],
+                 smaa="Version 2.7.1 och 2.7.2 har också ett par mindre förbättringar: du kan flytta och zooma bilden på hunden så att hela hunden får plats i cirkeln, och toppen på startskärmen, Avslutade spår och hundsidan är nu en sammanhängande grön yta på iOS 26 och senare."),
             dict(id="versjon-2-7", tittel="Version 2.7: Apple Watch och bild på hunden", dato="December 2026 · iPhone",
                  tekst="Följ spåret på klockan och låsskärmen, ge varje hund en egen bild och rita mjuka svängar och störspår i spårplanerna.",
                  bilder=[],
@@ -299,7 +317,7 @@ T["en"] = dict(
     forside=dict(
         tittel="Trax – tracking training for dogs",
         beskrivelse="Trax is an iPhone and Android app for tracking training with your dog. Lay tracks with GPS, get alerted at each item and see how well your dog held the track.",
-        nyhet_b="New", nyhet="Apple Watch and dog photos in version 2.7",
+        nyhet_b="New", nyhet="Notes and photos while laying a track in version 2.7.2",
         h1=("Follow the track.", "See the progress."),
         ingress="Trax records the track while you lay it, tells you when your dog is getting close to an item, and shows you afterwards how well your dog held the track.",
         pris=("$11.99, once.", "No subscription, no account, no ads."),
@@ -351,6 +369,7 @@ T["en"] = dict(
                 ("Cross tracks", "Lay a fresher track across it, with an alert before the crossing."),
                 ("IGP levels and template", "Pick a level from IGP-V to FH 3, see your steps against the requirement and lay the track by a template on the map."),
                 ("Blood tracks", "Wound beds, blood stops, game and flight direction, with their own buttons while laying."),
+                ("Notes and photos <span class=\"ios\">iPhone</span>", "Write a note or take a photo where you stand, for example at a corner. It is shown on the map when your dog runs the track."),
                 ("Track plans <span class=\"ios\">iPhone</span>", "Draw the track on the map at home, with soft corners and cross tracks, and lay it by the plan outdoors."),
                 ("Hold to stop", "The track never ends by accident."),
             ]),
@@ -387,9 +406,17 @@ T["en"] = dict(
     ),
     nytt=dict(
         tittel="What’s new in Trax",
-        beskrivelse="What’s new in Trax: Apple Watch and dog photos in version 2.7, track plans in version 2.6, and a new track detail and the dog page in version 2.5.",
+        beskrivelse="What’s new in Trax: notes and photos while laying a track in version 2.7.2, Apple Watch and dog photos in version 2.7, track plans in version 2.6, and a new track detail and the dog page in version 2.5.",
         h1="What’s new in Trax", ingress="Updates are free for everyone who has the app.",
         versjoner=[
+            dict(id="versjon-2-7-2", tittel="Version 2.7.2: Notes and photos while laying a track", dato="December 2026 · iPhone",
+                 tekst="Remember exactly where the corners and articles are, even when your dog runs the track hours later.",
+                 bilder=[],
+                 punkter=[("A note where you stand", "Tap “Note” while laying the track and write, for example, “corner to the right of the grass tuft”. The note is saved where you are standing. The button is there for every track type."),
+                          ("A photo of the spot", "Take a photo or choose one from your camera roll in the same note."),
+                          ("On the map and in the track detail", "Notes are shown on the map when the track starts, and under “Notes from laying the track” in the track detail. Tap a note to see the photo."),
+                          ("Travels with the track", "Notes and photos are included when you send the track to another Trax user.")],
+                 smaa="Versions 2.7.1 and 2.7.2 also bring a couple of smaller improvements: you can move and zoom your dog’s photo so the whole dog fits in the circle, and the top of the home screen, Completed tracks and the dog page is now one continuous green area on iOS 26 and later."),
             dict(id="versjon-2-7", tittel="Version 2.7: Apple Watch and a photo of your dog", dato="December 2026 · iPhone",
                  tekst="Follow the track on your watch and the Lock Screen, give each dog its own photo, and draw soft corners and cross tracks in your track plans.",
                  bilder=[],
@@ -439,7 +466,7 @@ T["de"] = dict(
     forside=dict(
         tittel="Trax – Fährtentraining für Hunde",
         beskrivelse="Trax ist eine App für iPhone und Android für die Fährtenarbeit mit deinem Hund. Lege Fährten per GPS, erhalte bei jedem Gegenstand eine Meldung und sieh, wie gut dein Hund die Fährte gehalten hat.",
-        nyhet_b="Neu", nyhet="Apple Watch und Hundefoto in Version 2.7",
+        nyhet_b="Neu", nyhet="Notizen und Fotos beim Fährtenlegen in Version 2.7.2",
         h1=("Der Fährte folgen.", "Den Fortschritt sehen."),
         ingress="Trax zeichnet die Fährte auf, während du sie legst, meldet sich, wenn dein Hund sich einem Gegenstand nähert, und zeigt dir danach, wie gut er die Fährte gehalten hat.",
         pris=("12,99 €, einmalig.", "Kein Abo, kein Konto, keine Werbung."),
@@ -492,6 +519,7 @@ T["de"] = dict(
                 ("Verleitungsfährten", "Lege eine frischere Fährte quer darüber, mit einer Meldung vor der Kreuzung."),
                 ("IGP-Stufen und Vorlage", "Wähle eine Stufe von IGP-V bis FH 3, sieh die Schritte im Vergleich zur Vorgabe und lege die Fährte nach einer Vorlage auf der Karte."),
                 ("Schweißfährten", "Anschuss, Wundbett, Wild und Fluchtrichtung, mit eigenen Tasten beim Legen."),
+                ("Notizen und Fotos <span class=\"ios\">iPhone</span>", "Schreibe eine Notiz oder mache ein Foto dort, wo du stehst, zum Beispiel an einem Winkel. Sie erscheint auf der Karte, wenn dein Hund die Fährte arbeitet."),
                 ("Fährtenpläne <span class=\"ios\">iPhone</span>", "Zeichne die Fährte zu Hause auf der Karte, mit weichen Winkeln und Verleitungen, und lege sie draußen nach Plan."),
                 ("Stopp gedrückt halten", "Die Fährte wird nicht aus Versehen beendet."),
             ]),
@@ -528,9 +556,17 @@ T["de"] = dict(
     ),
     nytt=dict(
         tittel="Neu in Trax",
-        beskrivelse="Neu in Trax: Apple Watch und Hundefoto in Version 2.7, Fährtenpläne in Version 2.6, neue Fährtendetails und die Hundeseite in Version 2.5.",
+        beskrivelse="Neu in Trax: Notizen und Fotos beim Fährtenlegen in Version 2.7.2, Apple Watch und Hundefoto in Version 2.7, Fährtenpläne in Version 2.6, neue Fährtendetails und die Hundeseite in Version 2.5.",
         h1="Neu in Trax", ingress="Die Updates sind für alle, die die App haben, kostenlos.",
         versjoner=[
+            dict(id="versjon-2-7-2", tittel="Version 2.7.2: Notizen und Fotos beim Fährtenlegen", dato="Dezember 2026 · iPhone",
+                 tekst="Du weißt genau, wo die Winkel und Gegenstände liegen, auch wenn dein Hund die Fährte erst Stunden später arbeitet.",
+                 bilder=[],
+                 punkter=[("Eine Notiz dort, wo du stehst", "Tippe beim Legen der Fährte auf „Notiz“ und schreibe zum Beispiel „Winkel rechts vom Grasbüschel“. Die Notiz wird dort gespeichert, wo du stehst. Die Taste gibt es bei allen Fährtenarten."),
+                          ("Ein Foto der Stelle", "Mache ein Foto oder wähle eines aus der Mediathek in derselben Notiz."),
+                          ("Auf der Karte und in den Fährtendetails", "Die Notizen erscheinen auf der Karte, wenn die Fährte gestartet wird, und unter „Notizen vom Fährtenlegen“ in den Fährtendetails. Tippe auf eine Notiz, um das Foto zu sehen."),
+                          ("Reist mit der Fährte", "Notizen und Fotos sind dabei, wenn du die Fährte an einen anderen Trax-Nutzer schickst.")],
+                 smaa="Die Versionen 2.7.1 und 2.7.2 bringen außerdem zwei kleine Verbesserungen: Du kannst das Foto deines Hundes verschieben und zoomen, damit der ganze Hund in den Kreis passt, und der obere Bereich von Startseite, Fertige Fährten und Hundeseite ist unter iOS 26 und neuer jetzt eine durchgehende grüne Fläche."),
             dict(id="versjon-2-7", tittel="Version 2.7: Apple Watch und ein Foto deines Hundes", dato="Dezember 2026 · iPhone",
                  tekst="Verfolge die Fährte auf der Uhr und dem Sperrbildschirm, gib jedem Hund ein eigenes Foto und zeichne weiche Winkel und Verleitungen in deine Fährtenpläne.",
                  bilder=[],
