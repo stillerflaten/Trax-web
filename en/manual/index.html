@@ -107,7 +107,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="eyebrow">iOS app for tracking training</p>
     <h1>User manual</h1>
     <p class="lead">Everything you need to lay tracks, walk them and follow your training over time.</p>
-    <p class="updated">Last updated: 6 December 2026</p>
+    <p class="updated">Last updated: 11 December 2026</p>
     <div class="toc" id="innhold" role="navigation" aria-labelledby="innhold-tittel">
       <p class="eyebrow" id="innhold-tittel">Contents</p>
       <ol>
@@ -118,6 +118,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
       <li><a href="#sportype">Track type and blood tracks</a></li>
       <li><a href="#sok">Search: article and area search</a></li>
       <li><a href="#gjenstander">Items</a></li>
+      <li><a href="#notat">Notes and photos while laying</a></li>
       <li><a href="#lagre">Saving the track</a></li>
       <li><a href="#liggetid">Lie time</a></li>
       <li><a href="#kryss-spor">Cross tracks</a></li>
@@ -223,6 +224,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <figure class="shot"><img src="../../img/manual/manual-plan-draw-en.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>The plan is drawn on the map, with the length of each leg and the items numbered from the start.</figcaption></figure>
     <p>If you tap “Back” before a new plan is saved, the app asks whether you want to discard it. A saved plan is saved automatically as you change it. You change the name, group, track type and note later in the menu at the top right, where you also find “Reverse the track”, “Share plan” and “Delete plan”.</p>
     <p>The map starts on satellite. The map button at the bottom right switches between “Map”, “Topo” and “Satellite”, and turns “Show other plans” on or off. Other plans are shown as white dashed lines. If the track crosses another plan, or comes closer than 30 metres, a warning appears below the map.</p>
+    <p>Laying the track somewhere other than where you are? Tap “Search for a place” below the map, or the magnifying glass at the bottom right, and type a place name, a farm or an address. Norwegian place names come from Kartverket (the Norwegian Mapping Authority), so farms, hamlets and names in the forest are included. Places elsewhere in the world come from Apple Maps. Pick a result, and the map moves there and marks the place with a grey pin you can plan around.</p>
     <p>The list has one card per group. The map at the top of the card shows all the plans in the group, numbered and each in its own colour, and says “No tracks cross” or warns if tracks cross or are too close. Below the map are the plans with length and items, and “Lay” to lay the track. Tap a plan to open it. With ⋯ next to the group name you make a new plan in the group, rename the group or share all the plans in the group. Plans without a group each have their own card at the bottom. Touch and hold a plan to lay the track, share the plan or delete it.</p>
     <figure class="shot"><img src="../../img/manual/manual-plan-list-en.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>One card per group, with all the plans on the same map.</figcaption></figure>
     <p>Lay a track from a plan: tap “Lay” in the list, or “Lay track from plan” when the plan is open. “Lay track” opens with the plan’s track type, and the plan is shown dashed on the map with the lengths and items. The other plans in the same group are shown fainter, just so you see where they go. On satellite the plan is orange and the others white. Before you tap “Start”, a card at the top shows the plan’s name, the length, the distance to the start and the note. When the track is saved, the plan’s name is suggested, and the plan is marked “Laid” with the date in the list.</p>
@@ -302,8 +304,24 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p><span class="sr">Tip: </span>If the phone has not found your position yet, the item is not saved. Wait a few seconds until the track starts being drawn, and try again.</p></div>
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
-  <section class="m" id="lagre">
+  <section class="m" id="notat">
     <p class="eyebrow">08</p>
+    <h2>Notes and photos while laying</h2>
+    <ol class="steps">
+      <li>Stand at the spot you want to remember, for example a corner, and tap “Note”. The position is saved straight away, so you can take the time you need to write.</li>
+      <li>Write the note, for example “Corner to the right of the grass tuft”.</li>
+      <li>To add a photo of the spot, tap “Take photo” or “Choose photo”. A note can be text only, a photo only, or both.</li>
+      <li>Tap “Save”.</li>
+    </ol>
+    <p>“Note” is available on every track type. On blood tracks the button sits with the other blood track buttons.</p>
+    <p>Notes are shown as purple markers on the map while you lay the track, when the track is started and in the track overview. Tap a marker to read the note and see the photo full screen.</p>
+    <p>In the track overview, all notes are listed in the card “Notes from laying the track”. Tap a note to open it. There you can also edit or delete it.</p>
+    <p>Notes and photos are included when you send the track as a Trax file to another Trax user. GPX files only include the text. On blind tracks the notes are hidden.</p>
+    <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p><span class="sr">Tip: </span>If the phone hasn’t found your position yet, the note can’t be saved. Wait a few seconds until the track starts appearing on the map, and try again.</p></div>
+    <p class="back"><a href="#innhold">↑ Back to contents</a></p>
+  </section>
+  <section class="m" id="lagre">
+    <p class="eyebrow">09</p>
     <h2>Saving the track</h2>
     <p class="intro">When you tap “Stop”, the “Save track” sheet opens. At the top you see the length, the number of items and the time.</p>
     <ul>
@@ -320,7 +338,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="liggetid">
-    <p class="eyebrow">09</p>
+    <p class="eyebrow">10</p>
     <h2>Lie time</h2>
     <p>Lie time (track age) is the time from when you started laying the track until the handler starts walking it. It counts up by itself and is shown both while the track is waiting and while it is being walked. When the track has been walked, the lie time is locked and saved with the track.</p>
     <p>To be told when the track has lain long enough, choose a lie time with the buttons in the “Save track” sheet: “None”, 15, 30, 45, 60 or 90 minutes, 2 hours, or “Custom …” with hours and minutes (up to 48 hours). Your last choice is remembered. On blood tracks the choices are 30 minutes and 1, 2, 3, 6, 12, 18 and 24 hours, and blood tracks remember their own choice.</p>
@@ -331,7 +349,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="kryss-spor">
-    <p class="eyebrow">10</p>
+    <p class="eyebrow">11</p>
     <h2>Cross tracks</h2>
     <p class="intro">A cross track is a fresher track that crosses the main track, to train the dog to stay on the right track.</p>
     <ol class="steps">
@@ -347,7 +365,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="ga-spor">
-    <p class="eyebrow">11</p>
+    <p class="eyebrow">12</p>
     <h2>Walking a track</h2>
     <p class="intro">As the handler, you walk the track with your dog. The track layer’s route and the items are shown on the map, and your own route is drawn in a different colour.</p>
     <ol class="steps">
@@ -369,7 +387,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="blindt-spor">
-    <p class="eyebrow">12</p>
+    <p class="eyebrow">13</p>
     <h2>Blind tracks</h2>
     <p class="intro">Walk the track without seeing where the track layer went, as in a trial.</p>
     <p>Turn on “Walk blind” before you tap “Start”. The switch is off when you open the track, so you turn it on each time. If the track was sent to you blind, it is already on (see “Sharing and receiving tracks”).</p>
@@ -385,7 +403,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="nattmodus">
-    <p class="eyebrow">13</p>
+    <p class="eyebrow">14</p>
     <h2>Night mode</h2>
     <p class="intro">When you train in the dark, night mode makes the screen dark and red, so your night vision is not ruined.</p>
     <ol class="steps">
@@ -400,7 +418,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="funn">
-    <p class="eyebrow">14</p>
+    <p class="eyebrow">15</p>
     <h2>Recording finds</h2>
     <p>When you come within the chosen distance of an item (12 metres by default), a banner shows its number, description and distance. The phone vibrates, also with the screen locked. If GPS is inaccurate, the app waits with the alert until the position is better. You choose the distance and alert type under Settings › Alerts (see “Alerts and voice alerts”).</p>
     <ul>
@@ -422,7 +440,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="varsler">
-    <p class="eyebrow">15</p>
+    <p class="eyebrow">16</p>
     <h2>Alerts and voice alerts</h2>
     <p class="intro">While the dog walks the track, the phone can alert you with vibration, sound and voice. All alerts are set under Settings › Alerts.</p>
     <ul>
@@ -443,7 +461,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="sporoversikt">
-    <p class="eyebrow">16</p>
+    <p class="eyebrow">17</p>
     <h2>Track overview</h2>
     <p class="intro">Tap a track on the home screen to see everything about it.</p>
     <ul>
@@ -466,7 +484,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="vurdering">
-    <p class="eyebrow">17</p>
+    <p class="eyebrow">18</p>
     <h2>Assessment and corners</h2>
     <p class="intro">Give each track an assessment, and see how many corners the IGP track had.</p>
     <p>The “Assessment” card is in the “Walk completed” sheet and on the “Overview” tab in the track overview. Everything is optional:</p>
@@ -482,7 +500,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="treningsmomenter">
-    <p class="eyebrow">18</p>
+    <p class="eyebrow">19</p>
     <h2>Training elements</h2>
     <p class="intro">Choose what the track should train, and assess each element once the track has been walked.</p>
     <p>The “Training elements” card is in the “Save track” sheet after the track has been laid, below the lie time. The first time, the list is empty. Tap “New element”, enter a name, for example “Sharp corner” or “Article on a steep slope”, and tap “Add”. The element is chosen right away and remembered for the next track. Tap an element to choose it or clear it.</p>
@@ -495,7 +513,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="avspilling">
-    <p class="eyebrow">19</p>
+    <p class="eyebrow">20</p>
     <h2>Playing back the walk</h2>
     <p class="intro">See how the dog worked, on top of the track that was laid.</p>
     <ol class="steps">
@@ -509,7 +527,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="hundens-spor">
-    <p class="eyebrow">20</p>
+    <p class="eyebrow">21</p>
     <h2>Dog’s track from a GPS collar</h2>
     <p class="intro">Does your dog wear a GPS collar, for example from Garmin or Tractive? Add the GPX file from the collar to see where the dog went compared with you and the track.</p>
     <ol class="steps">
@@ -526,7 +544,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="rediger">
-    <p class="eyebrow">21</p>
+    <p class="eyebrow">22</p>
     <h2>Editing a track</h2>
     <p class="intro">Trim the start or end of a track, for example a long tail because you forgot to tap Stop.</p>
     <ol class="steps">
@@ -540,7 +558,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="avvik">
-    <p class="eyebrow">22</p>
+    <p class="eyebrow">23</p>
     <h2>Deviation from track</h2>
     <p class="intro">See how closely the walk followed the track that was laid.</p>
     <p>The “Deviation from track” card is on the “Deviation” tab in the track overview for completed tracks. It shows:</p>
@@ -556,7 +574,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="vaer">
-    <p class="eyebrow">23</p>
+    <p class="eyebrow">24</p>
     <h2>Weather</h2>
     <p>Trax fetches the weather where the track started, for the time you started: temperature, wind and wind direction, precipitation and humidity. When the dog starts the track, the weather is fetched again, since the wind may have turned or picked up during the lie time. The weather is saved with the track and included in the PDF export, in the columns “Laid” and “Tracked”.</p>
     <p>While the track is laid and while the dog is tracking, a small arrow on the map, above the map buttons, shows where the wind is blowing and its strength in m/s. The arrow points where the wind is blowing, which is where the scent goes, and turns with the map. Tap the arrow to see, for example, “Wind from SW, 4 m/s”. The wind is fetched once at the start and is not updated along the way. The arrow is also shown on the map in the PDF and on the image for social media.</p>
@@ -565,7 +583,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="sosiale-medier">
-    <p class="eyebrow">24</p>
+    <p class="eyebrow">25</p>
     <h2>Share on social media</h2>
     <p class="intro">Show off the track: Trax makes an image with the track, the length, the lie time and the finds, ideally on top of a photo of you and your dog.</p>
     <ol class="steps">
@@ -584,7 +602,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="dele">
-    <p class="eyebrow">25</p>
+    <p class="eyebrow">26</p>
     <h2>Sharing and receiving tracks</h2>
     <p class="intro">The track layer and the handler do not need to use the same phone. The track layer sends the track as a Trax file.</p>
     <ol class="steps">
@@ -607,7 +625,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="pdf">
-    <p class="eyebrow">26</p>
+    <p class="eyebrow">27</p>
     <h2>PDF report</h2>
     <p>In the track overview, tap the share button at the top, choose “PDF (multiple)” and select one or more completed tracks. You get one PDF with one track per page, oldest first, with the map, key figures, items, finds, surface, assessment and weather, ready to send or print.</p>
     <p>The key figures also include the track type, corners, “Within X m of the track” and “Lost the track”, and the walk is coloured by deviation on the map, using the limit you chose in the track overview (see “Deviation from track”). Blood tracks also have the blood amount, tracking shoe/hoof and the blood stops. Each item is listed with its coordinate in the format you chose under Settings › Map and tracks, and how accurate the GPS was when the item was dropped, for example “±4 m accuracy”. Older tracks did not save the accuracy, and then it says “accuracy unknown”.</p>
@@ -616,7 +634,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="hunder">
-    <p class="eyebrow">27</p>
+    <p class="eyebrow">28</p>
     <h2>Dogs</h2>
     <p class="intro">Register the dogs you train with, so you can see which dog walked each track.</p>
     <ol class="steps">
@@ -649,7 +667,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="innstillinger">
-    <p class="eyebrow">28</p>
+    <p class="eyebrow">29</p>
     <h2>Settings</h2>
     <p>At the top of Settings is “My dogs”. Under “App” are Alerts, Map and tracks, Battery and Language. Under “Tracks and data” are “Import track”, which opens a track from a Trax or GPX file, for example a track someone has sent you, and Backup. Under “Help” are User manual and About Trax. Tap a row to open the page.</p>
     <ul>
@@ -666,7 +684,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="sikkerhetskopi">
-    <p class="eyebrow">29</p>
+    <p class="eyebrow">30</p>
     <h2>Backup and new phone</h2>
     <p class="intro">Keep your tracks safe if you lose your phone or switch to a new one.</p>
     <p>“Automatic Copy to iCloud Drive” under Settings › Backup is on by default. Trax then puts a backup in the “Trax” folder in your own iCloud Drive a few seconds after a track or a dog is saved or changed, so you don’t have to remember it. While a track is in progress, Trax waits until the track is saved. Below the switch it says when the last copy was made, or that iCloud Drive is off on the phone.</p>
@@ -681,7 +699,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="administrere">
-    <p class="eyebrow">30</p>
+    <p class="eyebrow">31</p>
     <h2>Deleting and recovering tracks</h2>
     <p>Swipe a track to the left on the home screen or on the “Completed tracks” page to delete it. You can also open a track, tap ⋯ at the top and choose “Delete track”. You are always asked before anything is deleted.</p>
     <div class="callout warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg><p><span class="sr">Important: </span>Deleted tracks cannot be recovered unless they are in a backup. Export the track as GPX or PDF first if you want to keep it.</p></div>
@@ -690,7 +708,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="feilsoking">
-    <p class="eyebrow">31</p>
+    <p class="eyebrow">32</p>
     <h2>Tips and troubleshooting</h2>
     <ul>
       <li>The track is jagged or has gaps: check that Trax has location access and that “Precise Location” is on.</li>
@@ -705,12 +723,13 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>
   <section class="m" id="personvern">
-    <p class="eyebrow">32</p>
+    <p class="eyebrow">33</p>
     <h2>Privacy</h2>
     <p>All tracks are stored on your phone. Trax has no account and no server of its own. If you use iCloud Drive, Trax puts a backup in the “Trax” folder in your own iCloud Drive. You can turn this off under Settings › Backup. Your tracks are shared only when you export them yourself.</p>
     <p>The image for social media is created on your phone. If you choose “Save Image”, iOS asks whether Trax may add photos to Photos. Trax can only add photos, not see your photos. If you choose your own photo to put the track on, Trax only sees the one photo you pick.</p>
     <p>To fetch the weather, the position and time where the track started, and where the dog started the track, are sent to Apple Weather. Apple does not link the request to you or your Apple Account, and no training data is sent.</p>
     <p>When you stop a track, the starting point is sent to the Norwegian Mapping Authority’s place name service (Kartverket) when you are in Norway, and to Apple elsewhere, to find the place name used in the track’s name. No training data is sent, and the place name is only stored as the name of the track. Without a connection, the name is the date and time.</p>
+    <p>When you search for a place in Track plans, the search text is sent to Kartverket’s place name service and to Apple Maps, and Apple also gets the centre of the map, so nearby results come first. Trax does not store the search.</p>
     <p>You find the full privacy policy under Settings › About Trax › Privacy policy.</p>
     <p class="back"><a href="#innhold">↑ Back to contents</a></p>
   </section>

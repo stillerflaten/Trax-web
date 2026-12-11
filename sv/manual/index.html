@@ -107,7 +107,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="eyebrow">iOS-app för spårträning</p>
     <h1>Användarmanual</h1>
     <p class="lead">Allt du behöver för att lägga spår, spåra och följa träningen över tid.</p>
-    <p class="updated">Senast uppdaterad: 6. december 2026</p>
+    <p class="updated">Senast uppdaterad: 11. december 2026</p>
     <div class="toc" id="innhold" role="navigation" aria-labelledby="innhold-tittel">
       <p class="eyebrow" id="innhold-tittel">Innehåll</p>
       <ol>
@@ -118,6 +118,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
       <li><a href="#sportype">Spårtyp och viltspår</a></li>
       <li><a href="#sok">Sök: föremålssök och ytsök</a></li>
       <li><a href="#gjenstander">Föremål</a></li>
+      <li><a href="#notat">Anteckning och foto under spårläggningen</a></li>
       <li><a href="#lagre">Spara spåret</a></li>
       <li><a href="#liggetid">Spårets ålder</a></li>
       <li><a href="#kryss-spor">Störspår</a></li>
@@ -223,6 +224,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <figure class="shot"><img src="../../img/manual/manual-plan-draw-sv.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Planen ritas på kartan, med längden på varje sträcka och föremålen numrerade från start.</figcaption></figure>
     <p>Trycker du på ”Tillbaka” innan en ny plan är sparad, frågar appen om du vill kasta den. En sparad plan sparas automatiskt när du ändrar den. Namn, grupp, spårtyp och meddelande ändrar du senare i menyn uppe till höger, där du också hittar ”Vänd spåret”, ”Dela plan” och ”Radera plan”.</p>
     <p>Kartan börjar på satellit. Kartknappen nere till höger växlar mellan ”Karta”, ”Topo” och ”Satellit”, och slår på eller av ”Visa andra planer”. De andra planerna visas vitt streckade. Korsar spåret en annan plan, eller kommer närmare än 30 meter, visas en varning under kartan.</p>
+    <p>Ska spåret läggas någon annanstans än där du är? Tryck på ”Sök efter plats” under kartan, eller förstoringsglaset nere till höger, och skriv ett ortnamn, en gård eller en adress. Norska ortnamn kommer från Kartverket, så även gårdar, byar och namn i skogen finns med. Platser i resten av världen kommer från Apple Kartor. Välj en träff, så flyttas kartan dit och platsen får en grå nål som du kan planera runt.</p>
     <p>Listan har ett kort för varje grupp. Kartan överst i kortet visar alla planer i gruppen, numrerade och i var sin färg, och säger ”Inga spår korsar” eller varnar om spår korsar eller ligger för nära. Under kartan står planerna med längd och föremål, och ”Lägg” för att lägga spåret. Tryck på en plan för att öppna den. Med ⋯ vid gruppnamnet gör du en ny plan i gruppen, byter namn på gruppen eller delar alla planer i gruppen. Planer utan grupp har var sitt kort längst ned. Håll inne på en plan för att lägga spåret, dela planen eller radera den.</p>
     <figure class="shot"><img src="../../img/manual/manual-plan-list-sv.jpg" width="420" height="913" alt="" loading="lazy"><figcaption>Ett kort för varje grupp, med alla planer på samma karta.</figcaption></figure>
     <p>Lägg spår efter planen: tryck på ”Lägg” i listan, eller ”Lägg spår efter planen” när planen är öppen. ”Lägg spår” öppnas med planens spårtyp, och planen visas streckad på kartan med längderna och föremålen. De andra planerna i samma grupp visas svagare, bara så att du ser var de ska ligga. På satellit är planen orange och de andra vita. Innan du trycker på ”Start” visar ett kort överst planens namn, längden, avståndet till start och meddelandet. När spåret sparas föreslås planens namn, och planen märks ”Lagt” med datum i listan.</p>
@@ -302,8 +304,24 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p><span class="sr">Tips: </span>Om telefonen inte har hittat din position än sparas inte föremålet. Vänta några sekunder tills spåret börjar ritas och försök igen.</p></div>
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
-  <section class="m" id="lagre">
+  <section class="m" id="notat">
     <p class="eyebrow">08</p>
+    <h2>Anteckning och foto under spårläggningen</h2>
+    <ol class="steps">
+      <li>Stå på platsen du vill komma ihåg, till exempel en vinkel, och tryck på ”Anteckning”. Positionen sparas direkt, så du kan ta den tid du behöver för att skriva.</li>
+      <li>Skriv anteckningen, till exempel ”Vinkel till höger om grästuvan”.</li>
+      <li>Vill du ha med ett foto av platsen trycker du på ”Ta foto” eller ”Välj foto”. Anteckningen kan vara bara text, bara foto eller båda.</li>
+      <li>Tryck på ”Spara”.</li>
+    </ol>
+    <p>”Anteckning” finns på alla spårtyper. På blodspår ligger knappen tillsammans med de andra blodspårsknapparna.</p>
+    <p>Anteckningarna visas som lila markeringar på kartan medan du lägger spåret, när spåret startas och i spåröversikten. Tryck på en markering för att läsa anteckningen och se fotot i helskärm.</p>
+    <p>I spåröversikten står alla anteckningar i kortet ”Anteckningar från spårläggningen”. Tryck på en anteckning för att öppna den. Där kan du också redigera eller radera den.</p>
+    <p>Anteckningarna och fotona följer med när du skickar spåret som Trax-fil till en annan Trax-användare. I GPX-filer följer bara texten med. På blindspår är anteckningarna dolda.</p>
+    <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p><span class="sr">Tips: </span>Har telefonen inte hittat din position ännu kan anteckningen inte sparas. Vänta några sekunder tills spåret börjar ritas på kartan, och försök igen.</p></div>
+    <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
+  </section>
+  <section class="m" id="lagre">
+    <p class="eyebrow">09</p>
     <h2>Spara spåret</h2>
     <p class="intro">När du trycker på ”Stoppa” öppnas arket ”Spara spår”. Högst upp ser du längden, antal föremål och tiden.</p>
     <ul>
@@ -320,7 +338,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="liggetid">
-    <p class="eyebrow">09</p>
+    <p class="eyebrow">10</p>
     <h2>Spårets ålder</h2>
     <p>Spårets ålder är tiden från att du började lägga spåret tills hundföraren startar spåret. Den räknas upp av sig själv och visas både medan spåret väntar och under spårningen. När spåret har spårats låses åldern och sparas med spåret.</p>
     <p>Vill du få besked när spåret har legat tillräckligt länge väljer du spårets ålder med knapparna i arket ”Spara spår”: ”Ingen”, 15, 30, 45, 60 eller 90 minuter, 2 timmar, eller ”Egen …” med timmar och minuter (högst 48 timmar). Ditt senaste val sparas. På viltspår är valen 30 minuter och 1, 2, 3, 6, 12, 18 och 24 timmar, och viltspår kommer ihåg sitt eget val.</p>
@@ -331,7 +349,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="kryss-spor">
-    <p class="eyebrow">10</p>
+    <p class="eyebrow">11</p>
     <h2>Störspår</h2>
     <p class="intro">Ett störspår är ett färskare spår som korsar huvudspåret, för att träna hunden att hålla sig på rätt spår.</p>
     <ol class="steps">
@@ -347,7 +365,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="ga-spor">
-    <p class="eyebrow">11</p>
+    <p class="eyebrow">12</p>
     <h2>Spåra</h2>
     <p class="intro">Som hundförare följer du hunden när den spårar. Spårläggarens rutt och föremålen visas på kartan, och din egen rutt ritas i en annan färg.</p>
     <ol class="steps">
@@ -369,7 +387,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="blindt-spor">
-    <p class="eyebrow">12</p>
+    <p class="eyebrow">13</p>
     <h2>Okänt spår</h2>
     <p class="intro">Spåra utan att se var spårläggaren gick, som på prov.</p>
     <p>Slå på ”Okänt spår” innan du trycker på ”Starta”. Reglaget är avstängt när du öppnar spåret, så du slår på det varje gång. Har spåret skickats till dig som okänt spår är det redan på (se ”Dela och ta emot spår”).</p>
@@ -385,7 +403,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="nattmodus">
-    <p class="eyebrow">13</p>
+    <p class="eyebrow">14</p>
     <h2>Nattläge</h2>
     <p class="intro">Tränar du i mörker gör nattläget skärmen mörk och röd, så att ditt mörkerseende inte förstörs.</p>
     <ol class="steps">
@@ -400,7 +418,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="funn">
-    <p class="eyebrow">14</p>
+    <p class="eyebrow">15</p>
     <h2>Registrera fynd</h2>
     <p>När du kommer inom valt avstånd från ett föremål (12 meter som standard) visas en banner med nummer, beskrivning och avstånd. Telefonen vibrerar, även med låst skärm. Om GPS:en är osäker väntar appen med aviseringen tills positionen är bättre. Du väljer avstånd och aviseringstyp under Inställningar › Aviseringar (se ”Aviseringar och röstaviseringar”).</p>
     <ul>
@@ -422,7 +440,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="varsler">
-    <p class="eyebrow">15</p>
+    <p class="eyebrow">16</p>
     <h2>Aviseringar och röstaviseringar</h2>
     <p class="intro">Medan hunden spårar kan telefonen avisera dig med vibration, ljud och röst. Alla aviseringar ställs in under Inställningar › Aviseringar.</p>
     <ul>
@@ -443,7 +461,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="sporoversikt">
-    <p class="eyebrow">16</p>
+    <p class="eyebrow">17</p>
     <h2>Spåröversikten</h2>
     <p class="intro">Tryck på ett spår på hemskärmen för att se allt om det.</p>
     <ul>
@@ -466,7 +484,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="vurdering">
-    <p class="eyebrow">17</p>
+    <p class="eyebrow">18</p>
     <h2>Bedömning och vinklar</h2>
     <p class="intro">Ge varje spår en bedömning och se hur många vinklar IGP-spåret hade.</p>
     <p>Kortet ”Bedömning” finns i arket ”Spåret är klart” och på fliken ”Översikt” i spåröversikten. Allt är valfritt:</p>
@@ -482,7 +500,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="treningsmomenter">
-    <p class="eyebrow">18</p>
+    <p class="eyebrow">19</p>
     <h2>Träningsmoment</h2>
     <p class="intro">Välj vad spåret ska träna på, och bedöm varje moment när spåret är spårat.</p>
     <p>Kortet ”Träningsmoment” finns i bladet ”Spara spår” när spåret är lagt, under spårets ålder. Första gången är listan tom. Tryck på ”Nytt moment”, skriv ett namn, till exempel ”Spetsig vinkel” eller ”Föremål i brant backe”, och tryck på ”Lägg till”. Momentet väljs direkt och sparas till nästa spår. Tryck på ett moment för att välja det eller ta bort valet.</p>
@@ -495,7 +513,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="avspilling">
-    <p class="eyebrow">19</p>
+    <p class="eyebrow">20</p>
     <h2>Spela upp spåret</h2>
     <p class="intro">Se hur hunden arbetade, ovanpå spåret som spårläggaren lade.</p>
     <ol class="steps">
@@ -509,7 +527,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="hundens-spor">
-    <p class="eyebrow">20</p>
+    <p class="eyebrow">21</p>
     <h2>Hundens spår från GPS-halsband</h2>
     <p class="intro">Har hunden GPS-halsband, till exempel från Garmin eller Tractive? Lägg till GPX-filen från halsbandet, så ser du var hunden gick i förhållande till dig och spåret.</p>
     <ol class="steps">
@@ -526,7 +544,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="rediger">
-    <p class="eyebrow">21</p>
+    <p class="eyebrow">22</p>
     <h2>Redigera spår</h2>
     <p class="intro">Klipp bort början eller slutet av ett spår, till exempel en lång svans för att du glömde att trycka på ”Stoppa”.</p>
     <ol class="steps">
@@ -540,7 +558,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="avvik">
-    <p class="eyebrow">22</p>
+    <p class="eyebrow">23</p>
     <h2>Avvikelse från spåret</h2>
     <p class="intro">Se hur väl du och hunden följde spåret som spårläggaren lade.</p>
     <p>Kortet ”Avvikelse från spåret” finns på fliken ”Avvikelse” i spåröversikten för avslutade spår. Det visar:</p>
@@ -556,7 +574,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="vaer">
-    <p class="eyebrow">23</p>
+    <p class="eyebrow">24</p>
     <h2>Väder</h2>
     <p>Trax hämtar vädret på platsen där spåret startade, för tidpunkten du startade: temperatur, vind och vindriktning, nederbörd och luftfuktighet. När hunden startar spåret hämtas vädret på nytt, eftersom vinden kan ha vänt eller ökat medan spåret åldrades. Väderdata sparas tillsammans med spåret och finns med i PDF-exporten, i kolumnerna ”Lagt” och ”Spårat”.</p>
     <p>Medan spåret läggs och medan hunden spårar visar en liten pil på kartan, ovanför kartknapparna, vart vinden blåser och styrkan i m/s. Pilen pekar dit vinden blåser, alltså dit vittringen går, och vrider sig med kartan. Tryck på pilen för att se till exempel ”Vind från SV, 4 m/s”. Vinden hämtas bara vid start och uppdateras inte under tiden. Pilen finns också med på kartan i PDF:en och på bilden för sociala medier.</p>
@@ -565,7 +583,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="sosiale-medier">
-    <p class="eyebrow">24</p>
+    <p class="eyebrow">25</p>
     <h2>Dela på sociala medier</h2>
     <p class="intro">Visa upp spåret: Trax gör en bild med spåret, längden, spårets ålder och fynden, gärna ovanpå en bild på dig och hunden.</p>
     <ol class="steps">
@@ -584,7 +602,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="dele">
-    <p class="eyebrow">25</p>
+    <p class="eyebrow">26</p>
     <h2>Dela och ta emot spår</h2>
     <p class="intro">Spårläggare och hundförare behöver inte använda samma telefon. Spårläggaren skickar spåret som en Trax-fil.</p>
     <ol class="steps">
@@ -607,7 +625,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="pdf">
-    <p class="eyebrow">26</p>
+    <p class="eyebrow">27</p>
     <h2>PDF-rapport</h2>
     <p>I spåröversikten trycker du på delningsknappen överst, väljer ”PDF (flera)” och markerar ett eller flera avslutade spår. Du får en PDF med ett spår per sida, äldst först, med karta, nyckeltal, föremål, fynd, underlag, anteckningar, bedömning och väder, redo att skicka eller skriva ut.</p>
     <p>Nyckeltalen innehåller också spårtyp, vinklar, ”Inom X m från spåret” och ”Tappade spåret”, och hundförarens rutt är färgad efter avvikelse på kartan, med gränsen du har valt i spåröversikten (se ”Avvikelse från spåret”). Viltspår har också blodmängd, spårsko/klöv och blodavbrotten. Varje föremål listas med koordinat i formatet du har valt under Inställningar › Karta och spår, och hur noggrann GPS:en var när föremålet lades ut, till exempel ”±4 m noggrannhet”. Äldre spår sparade inte noggrannheten, och då står det ”noggrannhet okänd”.</p>
@@ -616,7 +634,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="hunder">
-    <p class="eyebrow">27</p>
+    <p class="eyebrow">28</p>
     <h2>Hundar</h2>
     <p class="intro">Registrera hundarna du tränar med, så ser du vilken hund som spårade varje spår.</p>
     <ol class="steps">
@@ -649,7 +667,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="innstillinger">
-    <p class="eyebrow">28</p>
+    <p class="eyebrow">29</p>
     <h2>Inställningar</h2>
     <p>Överst i Inställningar finns ”Mina hundar”. Under ”Appen” finns Aviseringar, Karta och spår, Batteri och Språk. Under ”Spår och data” finns ”Importera spår”, som öppnar ett spår från en Trax- eller GPX-fil, till exempel ett spår som någon har skickat till dig, och Säkerhetskopiering. Under ”Hjälp” finns Användarmanual och Om Trax. Tryck på en rad för att öppna sidan.</p>
     <ul>
@@ -666,7 +684,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="sikkerhetskopi">
-    <p class="eyebrow">29</p>
+    <p class="eyebrow">30</p>
     <h2>Säkerhetskopia och ny telefon</h2>
     <p class="intro">Ta vara på dina spår om du tappar bort telefonen eller byter till en ny.</p>
     <p>”Automatisk kopia till iCloud Drive” under Inställningar › Säkerhetskopiering är på som standard. Trax lägger då en säkerhetskopia i mappen ”Trax” i din egen iCloud Drive några sekunder efter att ett spår eller en hund har sparats eller ändrats, så du slipper komma ihåg det själv. Medan ett spår läggs eller pågår väntar Trax tills spåret är sparat. Under reglaget står det när den senaste kopian gjordes, eller att iCloud Drive är avstängt på telefonen.</p>
@@ -681,7 +699,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="administrere">
-    <p class="eyebrow">30</p>
+    <p class="eyebrow">31</p>
     <h2>Radera och återställa spår</h2>
     <p>Svep ett spår åt vänster på hemskärmen eller på sidan ”Avslutade spår” för att radera det. Du kan också öppna ett spår, trycka på ⋯ överst och välja ”Radera spår”. Du får alltid frågan innan något raderas.</p>
     <div class="callout warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg><p><span class="sr">Viktigt: </span>Raderade spår kan inte återställas, om de inte finns i en säkerhetskopia. Exportera spåret som GPX eller PDF först om du vill spara det.</p></div>
@@ -690,7 +708,7 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="feilsoking">
-    <p class="eyebrow">31</p>
+    <p class="eyebrow">32</p>
     <h2>Tips och felsökning</h2>
     <ul>
       <li>Spåret blir hackigt eller får luckor: kontrollera att Trax har platsåtkomst och att ”Exakt plats” är på.</li>
@@ -705,12 +723,13 @@ figure.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
   <section class="m" id="personvern">
-    <p class="eyebrow">32</p>
+    <p class="eyebrow">33</p>
     <h2>Integritet</h2>
     <p>Alla spår sparas på din telefon. Trax har inget konto och ingen egen server. Om du använder iCloud Drive lägger Trax en säkerhetskopia i mappen ”Trax” i din egen iCloud Drive. Det kan du stänga av under Inställningar › Säkerhetskopiering. Dina spår delas bara när du själv exporterar dem.</p>
     <p>Bilden för sociala medier skapas på din telefon. Om du väljer ”Spara bild” frågar iOS om Trax får lägga till bilder i Bilder. Trax kan bara lägga till bilder, inte se dina bilder. Väljer du en egen bild att lägga spåret över får Trax bara se den bild du väljer.</p>
     <p>För att hämta vädret skickas positionen och tidpunkten där spåret startade, och där hunden startade spåret, till Apple Väder. Apple kopplar inte förfrågan till dig eller ditt Apple-konto, och inga träningsdata skickas.</p>
     <p>När du stoppar ett spår skickas startpunkten till norska Kartverkets ortnamnstjänst när du är i Norge, och annars till Apple, för att hitta ortnamnet i spårets namn. Inga träningsdata skickas, och ortnamnet sparas bara som spårets namn. Utan nätverk blir namnet datum och klockslag.</p>
+    <p>Söker du efter en plats i Spårplaner skickas söktexten till Kartverkets ortnamnstjänst och till Apple Kartor, och Apple får även kartans mittpunkt, så att träffar i närheten kommer först. Trax sparar inte sökningen.</p>
     <p>Hela integritetspolicyn hittar du under Inställningar › Om Trax › Integritetspolicy.</p>
     <p class="back"><a href="#innhold">↑ Till innehållet</a></p>
   </section>
