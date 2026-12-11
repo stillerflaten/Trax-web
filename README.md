@@ -73,7 +73,7 @@ python3 verktoy/lag-manual.py ../Trax
 python3 verktoy/lag-manual.py ../Trax de
 ```
 
-Kjør skriptet mot den app-versjonen som er i App Store (eller er sendt inn), ikke uten videre mot `main`: `main` i app-repoet kan ha endringer som ikke er ute ennå. For en bestemt versjon: `git -C ../Trax worktree add ../Trax-x.y <commit>` og `python3 verktoy/lag-manual.py ../Trax-x.y`. Nettmanualen er nå laget fra versjon 2.7.2 (app-main `45d1d78`, Trax PR #329).
+Kjør skriptet mot den app-versjonen som er i App Store (eller er sendt inn), ikke uten videre mot `main`: `main` i app-repoet kan ha endringer som ikke er ute ennå. For en bestemt versjon: `git -C ../Trax worktree add ../Trax-x.y <commit>` og `python3 verktoy/lag-manual.py ../Trax-x.y`. Nettmanualen er nå laget fra versjon 2.7.4 (app-main `b780f37`, Trax PR #335).
 
 Manualen bruker `stil.css` og menyen/bunnteksten fra `felles.py`; de egne reglene (innholdsliste, nummererte steg, tips, skjermbilder) står i `MANUAL_CSS` i skriptet. Nytt språk: legg til en linje i `LANGS` i skriptet og i `SPRAK`/`SIDER` i `felles.py`.
 
