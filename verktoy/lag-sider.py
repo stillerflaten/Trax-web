@@ -48,6 +48,10 @@ def side(l, key, tittel, beskrivelse, kropp, body_attr="", ekstra_head="", jsonl
             + f"\n<body{body_attr}>\n{nav(l, key, up)}\n{kropp}\n{bunn(l, key, up, AAR)}{skript}\n</body>\n</html>")
 
 
+# Juletemaet: hilsenen står skjult i HTML-en, og side.js viser den bare i juleperioden (datoene står i side.js).
+STJERNE = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.6 6.2 6.7.5-5.1 4.4 1.6 6.5L12 16.6l-5.8 3.5 1.6-6.5-5.1-4.4 6.7-.5z" fill="currentColor"/></svg>')
+
+
 # ---------------------------------------------------------------- Forsiden
 def forside(l):
     c = l["code"]
@@ -68,6 +72,7 @@ def forside(l):
     a1, a2, a3 = t["vifte_alt"]
     hero = f"""<section class="hero"><div class="wrap">
   <div>
+    <p class="julehilsen" hidden data-nyttaar="{esc(t["jul"][1])}">{STJERNE}<span>{esc(t["jul"][0])}</span></p>
     <a class="nyhet" href="{nyttlenke}"><b>{t["nyhet_b"]}</b>{t["nyhet"]} {PIL}</a>
     <h1>{t["h1"][0]} <span>{t["h1"][1]}</span></h1>
     <p class="ingress">{t["ingress"]}</p>

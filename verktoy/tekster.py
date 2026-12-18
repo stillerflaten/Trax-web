@@ -17,6 +17,7 @@ T["nb"] = dict(
     forside=dict(
         tittel="Trax – sportrening med hund",
         beskrivelse="Trax er en app for iPhone og Android for sportrening med hund. Legg spor med GPS, få varsel ved gjenstandene og se hvor godt hunden holdt sporet.",
+        jul=("God jul og godt nytt år!", "Godt nytt år!"),
         nyhet_b="Nytt", nyhet="Søk etter sted i sporplaner og større kartbilder i versjon 2.7.4",
         h1=("Følg sporet.", "Se fremgangen."),
         ingress="Trax registrerer sporet mens du legger det, sier fra når hunden nærmer seg gjenstandene, og viser etterpå hvor godt hunden holdt sporet.",
@@ -180,6 +181,7 @@ T["sv"] = dict(
     forside=dict(
         tittel="Trax – spårträning med hund",
         beskrivelse="Trax är en app för iPhone och Android för spårträning med hund. Lägg spår med GPS, få en avisering vid föremålen och se hur bra hunden höll spåret.",
+        jul=("God jul och gott nytt år!", "Gott nytt år!"),
         nyhet_b="Nytt", nyhet="Sök efter plats i spårplaner och större kartbilder i version 2.7.4",
         h1=("Följ spåret.", "Se framstegen."),
         ingress="Trax registrerar spåret medan du lägger det, säger till när hunden närmar sig föremålen och visar efteråt hur bra hunden höll spåret.",
@@ -343,6 +345,7 @@ T["en"] = dict(
     forside=dict(
         tittel="Trax – tracking training for dogs",
         beskrivelse="Trax is an iPhone and Android app for tracking training with your dog. Lay tracks with GPS, get alerted at each item and see how well your dog held the track.",
+        jul=("Merry Christmas and a happy New Year!", "Happy New Year!"),
         nyhet_b="New", nyhet="Place search in track plans and bigger map thumbnails in version 2.7.4",
         h1=("Follow the track.", "See the progress."),
         ingress="Trax records the track while you lay it, tells you when your dog is getting close to an item, and shows you afterwards how well your dog held the track.",
@@ -505,6 +508,7 @@ T["de"] = dict(
     forside=dict(
         tittel="Trax – Fährtentraining für Hunde",
         beskrivelse="Trax ist eine App für iPhone und Android für die Fährtenarbeit mit deinem Hund. Lege Fährten per GPS, erhalte bei jedem Gegenstand eine Meldung und sieh, wie gut dein Hund die Fährte gehalten hat.",
+        jul=("Frohe Weihnachten und ein gutes neues Jahr!", "Frohes neues Jahr!"),
         nyhet_b="Neu", nyhet="Ortssuche in Fährtenplänen und größere Kartenbilder in Version 2.7.4",
         h1=("Der Fährte folgen.", "Den Fortschritt sehen."),
         ingress="Trax zeichnet die Fährte auf, während du sie legst, meldet sich, wenn dein Hund sich einem Gegenstand nähert, und zeigt dir danach, wie gut er die Fährte gehalten hat.",
