@@ -3,7 +3,9 @@
    2) «Last ned» i menyen går rett til App Store på iPhone og Google Play på Android.
    3) Faner i «Slik fungerer det» på store skjermer (på mobil står alle stegene under hverandre).
    4) Myk inngang for delene under skjermkanten. Med «Reduser bevegelse» står alt stille.
-   5) Språkvelger og mobilmeny lukkes ved klikk utenfor eller Escape. */
+   5) Språkvelger og mobilmeny lukkes ved klikk utenfor eller Escape.
+   6) Juletema (snø og julehilsen) fra 18. desember 2026 til og med 1. januar 2027, etter datoen i nettleseren.
+      Etter det ser siden ut som vanlig, uten ny publisering. */
 (function(){
   var root=document.documentElement;
   root.classList.add('js');
@@ -55,4 +57,42 @@
   var det=document.querySelectorAll('details.sprak,details.meny');
   document.addEventListener('click',function(e){det.forEach(function(d){if(d.open&&!d.contains(e.target))d.open=false})});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')det.forEach(function(d){if(d.open){d.open=false;d.querySelector('summary').focus()}})});
+
+  // 6) Juletema. Forhåndsvisning: ?jul=1 (på), ?jul=0 (av) eller ?jul=2026-12-31 (later som det er den datoen).
+  //    Valget huskes til fanen lukkes, så du kan bla rundt på siden; ?jul= uten verdi glemmer det.
+  var JUL_FRA='2026-12-18', JUL_TIL='2027-01-01', NYTTAAR_FRA='2026-12-31';
+  var valg=null;
+  try{
+    var q=new URLSearchParams(location.search);
+    if(q.has('jul')){valg=q.get('jul');valg?sessionStorage.setItem('trax-jul',valg):sessionStorage.removeItem('trax-jul')}
+    else valg=sessionStorage.getItem('trax-jul');
+  }catch(e){}
+  var d=new Date(),idag=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+  if(valg&&/^\d{4}-\d{2}-\d{2}$/.test(valg))idag=valg;
+  var jul=valg==='1'||(valg!=='0'&&idag>=JUL_FRA&&idag<=JUL_TIL);
+  if(jul){
+    root.classList.add('jul');
+    var hilsen=document.querySelector('.julehilsen');
+    if(hilsen){
+      if(idag>=NYTTAAR_FRA&&hilsen.dataset.nyttaar)hilsen.querySelector('span').textContent=hilsen.dataset.nyttaar;
+      hilsen.hidden=false;
+    }
+    // Snøen faller bare øverst på siden og i det grønne kortet. Med «Reduser bevegelse» blir det ingen snø.
+    if(!still){
+      var sno=function(forelder,antall,klasse){
+        var lag=document.createElement('div');lag.className='sno '+(klasse||'');lag.setAttribute('aria-hidden','true');
+        for(var i=0;i<antall;i++){
+          var f=document.createElement('i'),r=Math.random,st=2+r()*4;
+          f.style.cssText='left:'+(r()*100).toFixed(1)+'%;width:'+st.toFixed(1)+'px;height:'+st.toFixed(1)+'px;opacity:'+(.45+r()*.5).toFixed(2)
+            +';--drift:'+((r()-.5)*60).toFixed(0)+'px;animation-duration:'+(9+r()*9).toFixed(1)+'s;animation-delay:-'+(r()*18).toFixed(1)+'s';
+          lag.appendChild(f);
+        }
+        forelder.insertBefore(lag,forelder.firstChild);
+      };
+      var smal=window.innerWidth<700;
+      sno(document.body,smal?22:40,'topp-sno');
+      var kort=document.querySelector('.priskort');
+      if(kort)sno(kort,smal?20:36);
+    }
+  }
 })();

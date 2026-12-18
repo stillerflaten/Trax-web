@@ -57,6 +57,12 @@ Skriptet lager også `sitemap.xml` og `robots.txt`. Det kan kjøres så mange ga
 - Funksjoner som bare finnes på iPhone (nå Sporplaner i 2.6) merkes med `<span class="ios">iPhone</span>`.
 - Prisen står én gang for begge butikkene: 149 kr (norsk og svensk), $11.99 (engelsk), 12,99 € (tysk).
 
+## Juletema (2026)
+
+Fra 18. desember 2026 til og med 1. januar 2027 faller det litt snø øverst på alle sider og i det grønne priskortet, og forsiden viser «God jul og godt nytt år!» (fra 31. desember «Godt nytt år!») over Nytt-pillen, som da er rød. Det styres av datoen i nettleseren i `side.js` (`JUL_FRA`, `JUL_TIL`, `NYTTAAR_FRA`), så siden går tilbake til vanlig utseende 2. januar uten at noe må publiseres. Hilsenen står skjult i HTML-en (tekstene i `tekster.py`, `jul=`), og vises bare av skriptet. Med «Reduser bevegelse» blir det ingen snø, bare hilsenen.
+
+Forhåndsvisning: legg til `?jul=1` (på), `?jul=0` (av) eller en dato, f.eks. `?jul=2026-12-31` eller `?jul=2027-01-02`. Valget huskes mens fanen er åpen; `?jul=` uten verdi glemmer det. Skal temaet brukes et annet år, endre de tre datoene.
+
 ## Ny versjon av appen
 
 Legg en ny versjon øverst i `versjoner` under `nytt` i `tekster.py` (med `id="versjon-x-y"` og to skjermbilder), og oppdater «Nytt»-pillen øverst på forsiden (`nyhet`). Det viktigste fra eldre versjoner flyttes inn i funksjonslisten (`funksjoner` → `grupper`).

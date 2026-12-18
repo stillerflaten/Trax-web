@@ -355,3 +355,25 @@ h2{font-size:clamp(34px,4.4vw,56px);line-height:1.04;font-weight:700}
 :lang(de) .hero h1{font-size:clamp(42px,4.8vw,68px)}
 .les>h1:first-child{padding-top:56px}
 .les{padding-bottom:72px}
+
+/* ---------- Juletema (side.js setter .jul på <html> fra 18.12.2026 til og med 1.1.2027) ----------
+   Snøen er små prikker som bare flyttes med transform, så den koster lite. Den ligger over innholdet,
+   men kan ikke klikkes, og forsvinner nedover så teksten under er lett å lese. */
+:root{--jul:#b8322a;--sno:#b7cfbf}
+@media (prefers-color-scheme:dark){:root{--jul:#e2685d;--sno:#ffffff}}
+.julehilsen{display:flex;align-items:center;gap:8px;margin:0 0 14px;font:600 15px var(--body);color:var(--jul)}
+.julehilsen[hidden]{display:none}
+.julehilsen svg{width:18px;height:18px;flex:none}
+.jul .nyhet b{background:var(--jul);color:#fff}
+.sno{position:absolute;left:0;right:0;top:0;overflow:hidden;pointer-events:none;z-index:15}
+.topp-sno{height:min(100vh,900px);-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.priskort .sno{bottom:0;border-radius:inherit;z-index:0}
+.jul .priskort{position:relative;isolation:isolate}
+.jul .priskort>:not(.sno){position:relative;z-index:1}
+.sno i{position:absolute;top:-10px;border-radius:50%;background:var(--sno);animation:snofall linear infinite;will-change:transform}
+.priskort .sno i{background:#fff}
+.topp-sno i{--fall:min(100vh,900px)}
+.priskort .sno i{--fall:900px}
+@keyframes snofall{to{transform:translate3d(var(--drift,0),calc(var(--fall) + 20px),0)}}
+@media (prefers-reduced-motion:reduce){.sno{display:none}}
+@media print{.sno{display:none}}
